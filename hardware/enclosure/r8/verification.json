@@ -1,0 +1,669 @@
+{
+  "input_stl_sha256": {
+    "radxa-taco-case.stl": "4063892c8103a972d0bc799e2e552aea7cea970c0a3c903b65ccf8102d0e9c24",
+    "radxa-taco-case-front-panel.stl": "7a0d22bc6384689d655dd8e0d9af1c1da03a1590fc708705da95896991e8f574"
+  },
+  "step_readback": {
+    "valid_solids": 10,
+    "shared_volume_mm3": 0.0,
+    "assembly_size_mm": [
+      148,
+      148,
+      147.2
+    ],
+    "shell_size_mm": [
+      148,
+      148,
+      133
+    ],
+    "lid_size_mm": [
+      147.6,
+      147.6,
+      5
+    ],
+    "wall_mm": 4,
+    "base_mm": 5,
+    "pcb_standoff_mm": 18,
+    "pcb_hole_centers_xy_mm": [
+      [
+        -53.35,
+        38.9
+      ],
+      [
+        -38.9,
+        -17.8
+      ],
+      [
+        46.0,
+        -17.8
+      ],
+      [
+        53.2,
+        38.95
+      ]
+    ],
+    "verified_corner_insert_bores": 4,
+    "native_board_solids": 730,
+    "native_board_rear_wall_overlaps": 0,
+    "usb_c_open_shell_overlap_area_mm2": 0.0,
+    "fan_size_mm": [
+      120,
+      120,
+      25
+    ],
+    "fan_pitch_mm": 105,
+    "fan_vertical_insertion_offset_mm": 0,
+    "fan_insertion_overlap_mm3": 0.0,
+    "drive_gauge_count": 5,
+    "drive_gauge_size_mm": [
+      7,
+      69.85,
+      100.45
+    ],
+    "assumed_sata_insertion_mm": 2.3,
+    "drive_gauge_lid_clearance_mm": 1.25,
+    "drive_removal_sweep_overlap_mm3": 0.0,
+    "honeycomb": {
+      "front": {
+        "holes": 19,
+        "open_area_mm2": 1776.1,
+        "pattern_extent_mm": [
+          61.56,
+          56.19
+        ],
+        "vertex_up": true,
+        "outer_chamfer_mm": 0.4,
+        "outer_chamfer_angle_deg": 45,
+        "outer_min_web_mm": 1.6,
+        "throat_min_web_mm": 2.4
+      },
+      "rear": {
+        "holes": 19,
+        "open_area_mm2": 1776.1,
+        "pattern_extent_mm": [
+          61.56,
+          56.19
+        ],
+        "vertex_up": true,
+        "outer_chamfer_mm": 0.4,
+        "outer_chamfer_angle_deg": 45,
+        "outer_min_web_mm": 1.6,
+        "throat_min_web_mm": 2.4
+      },
+      "floor": {
+        "holes": 19,
+        "open_area_mm2": 1492.26,
+        "pattern_extent_mm": [
+          52.19,
+          57.23
+        ],
+        "outer_chamfer_mm": 0.4,
+        "outer_chamfer_angle_deg": 45,
+        "outer_min_web_mm": 1.6,
+        "throat_min_web_mm": 2.4,
+        "outer_min_pcb_countersink_gap_mm": 24.119,
+        "center_xy_mm": [
+          0.0,
+          27.9
+        ],
+        "board_mount_clearance_mm": [
+          {
+            "xy_mm": [
+              -53.35,
+              38.9
+            ],
+            "through_hole_gap_mm": 25.87,
+            "standoff_footprint_gap_mm": 24.52,
+            "throat_countersink_gap_mm": 24.67
+          },
+          {
+            "xy_mm": [
+              -38.9,
+              -17.8
+            ],
+            "through_hole_gap_mm": 31.55,
+            "standoff_footprint_gap_mm": 30.2,
+            "throat_countersink_gap_mm": 30.35
+          },
+          {
+            "xy_mm": [
+              46.0,
+              -17.8
+            ],
+            "through_hole_gap_mm": 35.428,
+            "standoff_footprint_gap_mm": 34.078,
+            "throat_countersink_gap_mm": 34.228
+          },
+          {
+            "xy_mm": [
+              53.2,
+              38.95
+            ],
+            "through_hole_gap_mm": 25.719,
+            "standoff_footprint_gap_mm": 24.369,
+            "throat_countersink_gap_mm": 24.519
+          }
+        ]
+      },
+      "front_rear_midplane_difference_mm2": 0.0
+    },
+    "clear_height_mm": 128,
+    "fan_mount": {
+      "flat_seat_y_mm": 97.9,
+      "verified_through_bores": 4,
+      "through_bore_mm": 4.5,
+      "outer_countersink_mm": 8.4,
+      "countersink_angle_deg": 90,
+      "nominal_grip_mm": 29
+    },
+    "body_size_mm": [
+      148,
+      148,
+      138
+    ],
+    "feet": {
+      "count": 4,
+      "foot_diameters_mm": [
+        19,
+        10
+      ],
+      "foot_height_mm": 7,
+      "tpu_pad_diameter_mm": 10,
+      "tpu_pad_thickness_mm": 2,
+      "adhesive_allowance_mm": 0.2,
+      "insert_pilot_mm": [
+        4.2,
+        4.5
+      ],
+      "m3_insert_length_mm": 4,
+      "inner_countersink_mm": 6.2,
+      "shell_through_hole_mm": 3.4,
+      "mounts": [
+        {
+          "xy_mm": [
+            -64.0,
+            -30.1
+          ],
+          "driver_mm": 7,
+          "minimum_gap_to_shell_mm": 0.0,
+          "minimum_gap_to_fan_mm": 99.578
+        },
+        {
+          "xy_mm": [
+            -64.0,
+            85.9
+          ],
+          "driver_mm": 7,
+          "minimum_gap_to_shell_mm": 0.0,
+          "minimum_gap_to_fan_mm": 0.5
+        },
+        {
+          "xy_mm": [
+            64.0,
+            -30.1
+          ],
+          "driver_mm": 7,
+          "minimum_gap_to_shell_mm": 0.0,
+          "minimum_gap_to_fan_mm": 99.578
+        },
+        {
+          "xy_mm": [
+            64.0,
+            85.9
+          ],
+          "driver_mm": 7,
+          "minimum_gap_to_shell_mm": 0.0,
+          "minimum_gap_to_fan_mm": 0.5
+        }
+      ],
+      "insert_pilot_bottom_wall_mm": 2.5
+    },
+    "upright_corner_arcs": {
+      "count": 4,
+      "outer_radius_mm": 6,
+      "inner_radius_mm": 2,
+      "lid_radius_mm": 5.8,
+      "concentric": true,
+      "radial_wall_thickness_mm": 4,
+      "lid_inset_mm": 0.2,
+      "center_xy_mm": [
+        [
+          -68,
+          -40.1
+        ],
+        [
+          -68,
+          95.9
+        ],
+        [
+          68,
+          -40.1
+        ],
+        [
+          68,
+          95.9
+        ]
+      ]
+    },
+    "horizontal_exterior_rounds": {
+      "lid_top_mm": 1.2,
+      "shell_bottom_mm": 0.5,
+      "sides_per_rim": 4,
+      "tangent_corner_transitions_per_rim": 4,
+      "full_foot_land_count": 4
+    }
+  },
+  "stl_readback": {
+    "shell": {
+      "watertight": true,
+      "consistent_winding": true,
+      "bodies": 1,
+      "triangles": 22194
+    },
+    "lid": {
+      "watertight": true,
+      "consistent_winding": true,
+      "bodies": 1,
+      "triangles": 2494
+    },
+    "foot": {
+      "watertight": true,
+      "consistent_winding": true,
+      "bodies": 1,
+      "triangles": 2340
+    },
+    "foot-pad": {
+      "watertight": true,
+      "consistent_winding": true,
+      "bodies": 1,
+      "triangles": 280
+    }
+  },
+  "fdm_manufacturing_check": {
+    "material": "PETG",
+    "build_volume_mm": [
+      256,
+      256,
+      256
+    ],
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "shell_stl": {
+      "status": "ok",
+      "warning_count": 47,
+      "warning_rules": [
+        "printing.overhang_angle",
+        "printing.bridge_length"
+      ],
+      "estimated_min_local_wall_mm": 0.96,
+      "mesh_limits": [
+        "pin and embossed feature classification",
+        "hole diameter above 3 mm"
+      ]
+    },
+    "lid_solid": {
+      "status": "ok",
+      "warning_count": 0,
+      "warning_rules": [],
+      "estimated_min_local_wall_mm": 4.9071
+    },
+    "shell_solid": {
+      "status": "not_checked",
+      "warning_count": 120,
+      "warning_rules": [
+        "printing.overhang_angle",
+        "printing.bridge_length"
+      ],
+      "estimated_min_local_wall_mm": 0.96,
+      "limit": "solid was not measured in full: R8 one-piece shell had no self-intersection looked for (the check's budget of 1000 faces was spent on the parts before it; its topology alone was checked)"
+    },
+    "foot_solid": {
+      "status": "ok",
+      "warning_count": 0,
+      "warning_rules": [],
+      "estimated_min_local_wall_mm": 2.5
+    },
+    "foot_pad_solid": {
+      "status": "ok",
+      "warning_count": 0,
+      "warning_rules": [],
+      "estimated_min_local_wall_mm": 2.0,
+      "material": "TPU"
+    }
+  },
+  "bambu_studio_reopen": {
+    "file": {
+      "filename": "CyberMachine-r8-p1s-petg.3mf",
+      "size_bytes": 421244,
+      "sha256": "85ce8575ac13ea47799749c22e431a2b15dc2fad2b8b2852bbdc1ec50592967b"
+    },
+    "project_settings": {
+      "print_settings_id": "CyberMachine R8 PETG 0.20 4 walls",
+      "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+      "filament_type": [
+        "PETG"
+      ],
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "wall_loops": "4",
+      "sparse_infill_density": "25%",
+      "curr_bed_type": "Textured PEI Plate",
+      "support_type": "tree(auto)",
+      "filament_settings_id": [
+        "Generic PETG @BBL P1P"
+      ],
+      "version": "02.08.02.61",
+      "max_mesh_error_mm": 3.8645019486693855e-06
+    },
+    "plates": [
+      {
+        "name": "01 One-piece shell",
+        "part_count": 1,
+        "input_stl": [
+          {
+            "filename": "CyberMachine-r8-shell.stl",
+            "size_bytes": 1109784,
+            "sha256": "c4e5c5f10db80de4a883cbb107f702cad671df4fcf7ea61ad43975c996fcb65b"
+          }
+        ],
+        "estimated_seconds": 35200,
+        "estimated_petg_g": 376.2,
+        "support_seconds": 0,
+        "bridge_seconds": 824,
+        "deposited_path_bounds_mm": [
+          [
+            48.846,
+            46.847,
+            0.2
+          ],
+          [
+            207.154,
+            205.154,
+            133.0
+          ]
+        ],
+        "support_path_bounds_mm": null,
+        "estimated_support_deposited_g": 0,
+        "estimated_bridge_deposited_g": 6.195,
+        "bbox_mm": [
+          {
+            "depth": 148.0,
+            "height": 133.0,
+            "width": 148.0,
+            "x": 54.0,
+            "y": 54.0,
+            "z": 0.0
+          }
+        ],
+        "warning": ""
+      },
+      {
+        "name": "02 Drive access lid",
+        "part_count": 1,
+        "input_stl": [
+          {
+            "filename": "CyberMachine-r8-lid.stl",
+            "size_bytes": 124784,
+            "sha256": "956dd6dd7207b25506ab7bd217fe60230d49fd5705e8feeb579f213f067e8691"
+          }
+        ],
+        "estimated_seconds": 7924,
+        "estimated_petg_g": 76.53,
+        "support_seconds": 0,
+        "bridge_seconds": 919,
+        "deposited_path_bounds_mm": [
+          [
+            51.586,
+            49.586,
+            0.2
+          ],
+          [
+            204.414,
+            202.414,
+            5.0
+          ]
+        ],
+        "support_path_bounds_mm": null,
+        "estimated_support_deposited_g": 0,
+        "estimated_bridge_deposited_g": 6.96,
+        "bbox_mm": [
+          {
+            "depth": 147.60000610351562,
+            "height": 5.0,
+            "width": 147.60000610351562,
+            "x": 361.3999938964844,
+            "y": 54.20000076293945,
+            "z": 0.0
+          }
+        ],
+        "warning": ""
+      },
+      {
+        "name": "03 Four PETG conical feet",
+        "part_count": 4,
+        "input_stl": [
+          {
+            "filename": "CyberMachine-r8-foot.stl",
+            "size_bytes": 117084,
+            "sha256": "806c1204328977baeb7e9d786e694edf8983517a9b38fe70631c4c02149a1ceb"
+          },
+          {
+            "filename": "CyberMachine-r8-foot.stl",
+            "size_bytes": 117084,
+            "sha256": "806c1204328977baeb7e9d786e694edf8983517a9b38fe70631c4c02149a1ceb"
+          },
+          {
+            "filename": "CyberMachine-r8-foot.stl",
+            "size_bytes": 117084,
+            "sha256": "806c1204328977baeb7e9d786e694edf8983517a9b38fe70631c4c02149a1ceb"
+          },
+          {
+            "filename": "CyberMachine-r8-foot.stl",
+            "size_bytes": 117084,
+            "sha256": "806c1204328977baeb7e9d786e694edf8983517a9b38fe70631c4c02149a1ceb"
+          }
+        ],
+        "estimated_seconds": 1292,
+        "estimated_petg_g": 5.54,
+        "support_seconds": 0,
+        "bridge_seconds": 0,
+        "deposited_path_bounds_mm": [
+          [
+            98.776,
+            96.77431995763685,
+            0.2
+          ],
+          [
+            157.222,
+            155.22476261253834,
+            7.0
+          ]
+        ],
+        "support_path_bounds_mm": null,
+        "estimated_support_deposited_g": 0,
+        "estimated_bridge_deposited_g": 0,
+        "bbox_mm": [
+          {
+            "depth": 18.997514724731445,
+            "height": 7.0,
+            "width": 18.995018005371094,
+            "x": 98.50249481201172,
+            "y": -208.69876098632812,
+            "z": 0.0
+          },
+          {
+            "depth": 18.997514724731445,
+            "height": 7.0,
+            "width": 18.995018005371094,
+            "x": 98.50249481201172,
+            "y": -168.69876098632812,
+            "z": 0.0
+          },
+          {
+            "depth": 18.997514724731445,
+            "height": 7.0,
+            "width": 18.995010375976562,
+            "x": 138.50250244140625,
+            "y": -208.69876098632812,
+            "z": 0.0
+          },
+          {
+            "depth": 18.997514724731445,
+            "height": 7.0,
+            "width": 18.995010375976562,
+            "x": 138.50250244140625,
+            "y": -168.69876098632812,
+            "z": 0.0
+          }
+        ],
+        "warning": ""
+      }
+    ]
+  },
+  "input_stl_height_mm": {
+    "case_external": 130,
+    "included_bottom": 2
+  },
+  "tpu_bambu_studio_reopen": {
+    "file": {
+      "filename": "CyberMachine-r8-feet-p1s-tpu.3mf",
+      "size_bytes": 35628,
+      "sha256": "e5fdc0d83f381fa675da02a527a6645f71977902a67a8354be6cff4463fc3186"
+    },
+    "project_settings": {
+      "print_settings_id": "CyberMachine R8 TPU 0.20 4 walls",
+      "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+      "filament_type": [
+        "TPU"
+      ],
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "wall_loops": "4",
+      "sparse_infill_density": "25%",
+      "curr_bed_type": "Textured PEI Plate",
+      "support_type": "tree(auto)",
+      "filament_settings_id": [
+        "Generic TPU @BBL P1P"
+      ],
+      "version": "02.08.02.61",
+      "max_mesh_error_mm": 2.401226808501633e-07
+    },
+    "plates": [
+      {
+        "name": "Four TPU contact pads",
+        "part_count": 4,
+        "input_stl": [
+          {
+            "filename": "CyberMachine-r8-foot-pad.stl",
+            "size_bytes": 14084,
+            "sha256": "38e524206521caff047e87fb786c570c4b9dd959362fdfb25c8a29224764ecdf"
+          },
+          {
+            "filename": "CyberMachine-r8-foot-pad.stl",
+            "size_bytes": 14084,
+            "sha256": "38e524206521caff047e87fb786c570c4b9dd959362fdfb25c8a29224764ecdf"
+          },
+          {
+            "filename": "CyberMachine-r8-foot-pad.stl",
+            "size_bytes": 14084,
+            "sha256": "38e524206521caff047e87fb786c570c4b9dd959362fdfb25c8a29224764ecdf"
+          },
+          {
+            "filename": "CyberMachine-r8-foot-pad.stl",
+            "size_bytes": 14084,
+            "sha256": "38e524206521caff047e87fb786c570c4b9dd959362fdfb25c8a29224764ecdf"
+          }
+        ],
+        "estimated_seconds": 639,
+        "estimated_tpu_g": 0.87,
+        "support_seconds": 0,
+        "bridge_seconds": 0,
+        "deposited_path_bounds_mm": [
+          [
+            103.20131402449992,
+            101.211,
+            0.2
+          ],
+          [
+            152.78607071077406,
+            150.78868597550007,
+            2.0
+          ]
+        ],
+        "support_path_bounds_mm": null,
+        "estimated_support_deposited_g": 0,
+        "estimated_bridge_deposited_g": 0,
+        "bbox_mm": [
+          {
+            "depth": 9.99755573272705,
+            "height": 2.0,
+            "width": 9.995109558105469,
+            "x": 103.00244140625,
+            "y": 103.001220703125,
+            "z": 0.0
+          },
+          {
+            "depth": 9.99755573272705,
+            "height": 2.0,
+            "width": 9.995109558105469,
+            "x": 103.00244140625,
+            "y": 143.001220703125,
+            "z": 0.0
+          },
+          {
+            "depth": 9.99755573272705,
+            "height": 2.0,
+            "width": 9.995100975036621,
+            "x": 143.00245666503906,
+            "y": 103.001220703125,
+            "z": 0.0
+          },
+          {
+            "depth": 9.99755573272705,
+            "height": 2.0,
+            "width": 9.995100975036621,
+            "x": 143.00245666503906,
+            "y": 143.001220703125,
+            "z": 0.0
+          }
+        ],
+        "warning": ""
+      }
+    ]
+  },
+  "no_support_honeycomb_toolpaths": {
+    "printer": "P1S",
+    "material": "PETG",
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "vertical_hex_rotation_deg": 90,
+    "regular_hex_upper_edge_angle_to_layer_deg": 30,
+    "same_support_disabled_process": {
+      "flat_up": {
+        "bridge": {
+          "deposited_segment_count": 0,
+          "longest_xy_segment_mm": 0
+        },
+        "overhang_wall": {
+          "deposited_segment_count": 190,
+          "longest_xy_segment_mm": 5.686
+        }
+      },
+      "vertex_up": {
+        "bridge": {
+          "deposited_segment_count": 49,
+          "longest_xy_segment_mm": 5.238
+        },
+        "overhang_wall": {
+          "deposited_segment_count": 140,
+          "longest_xy_segment_mm": 0.49
+        }
+      }
+    },
+    "rear_io_max_geometric_bridge_span_mm": 16.15
+  }
+}

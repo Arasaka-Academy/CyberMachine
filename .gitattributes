@@ -8,6 +8,7 @@
 
 # Compressed projects and visual reference files are binary artifacts.
 *.3mf binary
+*.stl binary
 *.zip binary
 *.png binary
 *.pdf binary

@@ -1,0 +1,100 @@
+{
+  "preset_sources": {
+    "machine/Bambu Lab P1S 0.4 nozzle.json": "ce54a60c2b4677f6f64286e26967f133e2b54a91e2375cb5923940071ddee526",
+    "machine/fdm_bbl_3dp_001_common.json": "2ca207f457c1f9b3eb25a1801adb2eaa8ddc5620f5a8945abb51a3fcddab5e47",
+    "machine/fdm_machine_common.json": "26ef8ee697849323e67d8e1a9026c175cebe3397e38c5091dddb5cd3fc52e94c",
+    "machine/Bambu Lab P1S 0.4 nozzle template machine_start_gcode.json": "ecfedd58ee4775dec2dafe0a14c1adbcd1fe3c83d2f85e9a252cceec05d2730e",
+    "machine/Bambu Lab P1S 0.4 nozzle template machine_end_gcode.json": "766999ac6456c7ddd82aa47a3dbd9ef71d1e9333483305999b3530befe22ab7d",
+    "machine/Bambu Lab P1S 0.4 nozzle template time_lapse_gcode.json": "af84ee5b92597644c2a27ee45a0c811b748bcc8230b7c378a16d1fd405b46f44",
+    "machine/Bambu Lab P1S 0.4 nozzle template change_filament_gcode.json": "3194e4322c3b8953a187e11a0ccc198949244065fb5caf62a67443f8acc54dde",
+    "machine/Bambu Lab P1S 0.4 nozzle template layer_change_gcode.json": "f0ca694af70aec99a72501da294b8c73b8d655e8adab004325b27d2df83b98f1",
+    "filament/P1P/Generic PETG @BBL P1P.json": "a79a42593ac97ca140b839f3a6696bbe2a4328b380a4752204ae0fd47bd1d03a",
+    "filament/Generic PETG @base.json": "6f6c6f213537cf75ab87f5eae7454a876ca268208d70f6b241c5396224a95b1a",
+    "filament/fdm_filament_pet.json": "3ed1b36367fe6df800103a9deaaa036f9d79c7afda3f3a17514dff23aa96c7d8",
+    "filament/fdm_filament_common.json": "8c7105b7d59a28f600c43a946f067b8b4d707b9711c0bf6b88e9166e48878548",
+    "filament/fdm_filament_template_direct_dual.json": "e0f564b83f3ef70cce4de1401dd7cd855d6fbd834343cb8f4292f2a1ac3efc51",
+    "process/0.20mm Standard @BBL X1C.json": "e4d3f211b6ef87e9612c96f3ac2d18413e0610fff7eeb815a76420344a3b0a19",
+    "process/fdm_process_single_0.20.json": "cdda8d56d67f62a0faa892cb6efc605ebb5c745bf742f6ead4daaeb6627c182a",
+    "process/fdm_process_single_common.json": "05b38ac1318e465e817978b36da51754f928da0172738a20bb3a8d4a69eb4769",
+    "process/fdm_process_common.json": "d7981c4b92854f251b8697e1bb621c63fe393f263fb8024ab63c401525d543d7"
+  },
+  "file": {
+    "filename": "CyberMachine-r7-horizontal-flat-rear-shell-p1s-petg.3mf",
+    "size_bytes": 648306,
+    "sha256": "2921b60739beba8ab1932f37c4337fcf69dfb39a664a309a7fc707c943ccc3d2"
+  },
+  "project_settings": {
+    "print_settings_id": "CyberMachine R7 Flat Rear PETG 0.20 4 walls",
+    "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+    "filament_type": [
+      "PETG"
+    ],
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "sparse_infill_density": "25%",
+    "curr_bed_type": "Textured PEI Plate",
+    "support_type": "tree(auto)",
+    "filament_settings_id": [
+      "Generic PETG @BBL P1P"
+    ],
+    "version": "02.08.02.61",
+    "max_mesh_error_mm": 3.913525389975803e-06
+  },
+  "plates": [
+    {
+      "name": "R7 shell only",
+      "part_count": 1,
+      "input_stl": [
+        {
+          "filename": "CyberMachine-r7-horizontal-flat-rear-shell.stl",
+          "size_bytes": 3185484,
+          "sha256": "9313f90b261da96ff8de72b9f11bc4d1ded2f6ee8e0b8e40c88140c5afbe5a29"
+        }
+      ],
+      "estimated_seconds": 50518,
+      "estimated_petg_g": 519.89,
+      "support_seconds": 2478,
+      "bridge_seconds": 741,
+      "deposited_path_bounds_mm": [
+        [
+          47.744,
+          40.5653898464422,
+          0.2
+        ],
+        [
+          208.256,
+          228.34343155982558,
+          174.8
+        ]
+      ],
+      "support_path_bounds_mm": [
+        [
+          77.3235765263519,
+          40.5653898464422,
+          0.2
+        ],
+        [
+          182.756,
+          228.34343155982558,
+          130.2
+        ]
+      ],
+      "estimated_support_deposited_g": 19.711,
+      "estimated_bridge_deposited_g": 5.521,
+      "bbox_mm": [
+        {
+          "depth": 152.0,
+          "height": 174.89999389648438,
+          "width": 152.0,
+          "x": 52.0,
+          "y": 52.0,
+          "z": -4.824218535759428e-08
+        }
+      ],
+      "warning": ""
+    }
+  ]
+}

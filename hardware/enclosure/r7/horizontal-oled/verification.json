@@ -1,0 +1,260 @@
+{
+  "module": "1.5 inch SH1107 I2C, 128 x 128, white",
+  "vendor_module_mm": [
+    46,
+    34,
+    11
+  ],
+  "screen_center_from_shell_bottom_mm": 39.0,
+  "window_mm": [
+    28.2,
+    28.2
+  ],
+  "vendor_view_area_mm": [
+    28.86,
+    28.86
+  ],
+  "vendor_active_area_mm": [
+    26.86,
+    26.86
+  ],
+  "glass_recess_mm": 0.8,
+  "glass_to_panel_min_gap_mm": 0.25,
+  "pcb_offset_from_window_mm": [
+    0.0,
+    0.0
+  ],
+  "assumed_glass_front_to_pcb_front_mm": 2.3,
+  "assumed_pcb_thickness_mm": 1.6,
+  "module_and_connector_envelope_mm": [
+    46.0,
+    34.0,
+    20.0
+  ],
+  "header_plug_gauge_mm": [
+    7.5,
+    14.0,
+    16.1
+  ],
+  "nominal_envelope_clearances_mm": {
+    "cage": 3.075,
+    "bottom_fan": 17.7,
+    "closed_trays": 7.475
+  },
+  "removed_front_open_area_mm2": 3461.4,
+  "glass_max_pocket_mm": [
+    41.0,
+    35.0
+  ],
+  "rear_foam_nominal_compressed_mm": 0.5,
+  "mesh": {
+    "lid": {
+      "bounds_mm": [
+        [
+          -75.8,
+          -75.8,
+          0.0
+        ],
+        [
+          75.8,
+          75.8,
+          7.0
+        ]
+      ],
+      "triangles": 5744
+    },
+    "pcb_clamp": {
+      "bounds_mm": [
+        [
+          -25.3,
+          11.9,
+          0.0
+        ],
+        [
+          -18.3,
+          25.9,
+          4.2
+        ]
+      ],
+      "triangles": 372
+    }
+  },
+  "slice": {
+    "preset_sources": {
+      "machine/Bambu Lab P1S 0.4 nozzle.json": "ce54a60c2b4677f6f64286e26967f133e2b54a91e2375cb5923940071ddee526",
+      "machine/fdm_bbl_3dp_001_common.json": "2ca207f457c1f9b3eb25a1801adb2eaa8ddc5620f5a8945abb51a3fcddab5e47",
+      "machine/fdm_machine_common.json": "26ef8ee697849323e67d8e1a9026c175cebe3397e38c5091dddb5cd3fc52e94c",
+      "machine/Bambu Lab P1S 0.4 nozzle template machine_start_gcode.json": "ecfedd58ee4775dec2dafe0a14c1adbcd1fe3c83d2f85e9a252cceec05d2730e",
+      "machine/Bambu Lab P1S 0.4 nozzle template machine_end_gcode.json": "766999ac6456c7ddd82aa47a3dbd9ef71d1e9333483305999b3530befe22ab7d",
+      "machine/Bambu Lab P1S 0.4 nozzle template time_lapse_gcode.json": "af84ee5b92597644c2a27ee45a0c811b748bcc8230b7c378a16d1fd405b46f44",
+      "machine/Bambu Lab P1S 0.4 nozzle template change_filament_gcode.json": "3194e4322c3b8953a187e11a0ccc198949244065fb5caf62a67443f8acc54dde",
+      "machine/Bambu Lab P1S 0.4 nozzle template layer_change_gcode.json": "f0ca694af70aec99a72501da294b8c73b8d655e8adab004325b27d2df83b98f1",
+      "filament/P1P/Generic PETG @BBL P1P.json": "a79a42593ac97ca140b839f3a6696bbe2a4328b380a4752204ae0fd47bd1d03a",
+      "filament/Generic PETG @base.json": "6f6c6f213537cf75ab87f5eae7454a876ca268208d70f6b241c5396224a95b1a",
+      "filament/fdm_filament_pet.json": "3ed1b36367fe6df800103a9deaaa036f9d79c7afda3f3a17514dff23aa96c7d8",
+      "filament/fdm_filament_common.json": "8c7105b7d59a28f600c43a946f067b8b4d707b9711c0bf6b88e9166e48878548",
+      "filament/fdm_filament_template_direct_dual.json": "e0f564b83f3ef70cce4de1401dd7cd855d6fbd834343cb8f4292f2a1ac3efc51",
+      "process/0.20mm Standard @BBL X1C.json": "e4d3f211b6ef87e9612c96f3ac2d18413e0610fff7eeb815a76420344a3b0a19",
+      "process/fdm_process_single_0.20.json": "cdda8d56d67f62a0faa892cb6efc605ebb5c745bf742f6ead4daaeb6627c182a",
+      "process/fdm_process_single_common.json": "05b38ac1318e465e817978b36da51754f928da0172738a20bb3a8d4a69eb4769",
+      "process/fdm_process_common.json": "d7981c4b92854f251b8697e1bb621c63fe393f263fb8024ab63c401525d543d7"
+    },
+    "project": {
+      "file": {
+        "filename": "CyberMachine-r7-horizontal-oled-fit-p1s-petg.3mf",
+        "size_bytes": 100063,
+        "sha256": "01d2df7166a9871edcea1c5ddfb6fa936846b26f8189432aeb87c9cba7c2dd0b"
+      },
+      "project_settings": {
+        "print_settings_id": "CyberMachine R7 OLED PETG 0.20 4 walls",
+        "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+        "filament_type": [
+          "PETG"
+        ],
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "layer_height": "0.2",
+        "wall_loops": "4",
+        "sparse_infill_density": "25%",
+        "curr_bed_type": "Textured PEI Plate",
+        "support_type": "tree(auto)",
+        "filament_settings_id": [
+          "Generic PETG @BBL P1P"
+        ],
+        "version": "02.08.02.61",
+        "max_mesh_error_mm": 1.6847443751188962e-07
+      },
+      "plates": [
+        {
+          "name": "OLED cover and four PCB clamps",
+          "part_count": 5,
+          "input_stl": [
+            {
+              "filename": "CyberMachine-r7-horizontal-oled-lid.stl",
+              "size_bytes": 287284,
+              "sha256": "e571074699fbe651db0f801ae98a6c31ba698eef6a38fdeeffabff524e9f513b"
+            },
+            {
+              "filename": "CyberMachine-r7-horizontal-oled-pcb-clamp.stl",
+              "size_bytes": 18684,
+              "sha256": "59b19edaea45f0cfc35ac8c2d5cdc1b067306a9c143dbaf95810bceeffc5001d"
+            },
+            {
+              "filename": "CyberMachine-r7-horizontal-oled-pcb-clamp.stl",
+              "size_bytes": 18684,
+              "sha256": "59b19edaea45f0cfc35ac8c2d5cdc1b067306a9c143dbaf95810bceeffc5001d"
+            },
+            {
+              "filename": "CyberMachine-r7-horizontal-oled-pcb-clamp.stl",
+              "size_bytes": 18684,
+              "sha256": "59b19edaea45f0cfc35ac8c2d5cdc1b067306a9c143dbaf95810bceeffc5001d"
+            },
+            {
+              "filename": "CyberMachine-r7-horizontal-oled-pcb-clamp.stl",
+              "size_bytes": 18684,
+              "sha256": "59b19edaea45f0cfc35ac8c2d5cdc1b067306a9c143dbaf95810bceeffc5001d"
+            }
+          ],
+          "estimated_seconds": 9662,
+          "estimated_petg_g": 87.87,
+          "support_seconds": 0,
+          "bridge_seconds": 1006,
+          "deposited_path_bounds_mm": [
+            [
+              47.944,
+              45.944,
+              0.2
+            ],
+            [
+              232.114,
+              206.056,
+              7.0
+            ]
+          ],
+          "support_path_bounds_mm": null,
+          "estimated_support_deposited_g": 0,
+          "estimated_bridge_deposited_g": 7.58,
+          "bbox_mm": [
+            {
+              "depth": 151.60000610351562,
+              "height": 7.0,
+              "width": 151.60000610351562,
+              "x": 52.19999694824219,
+              "y": 52.19999694824219,
+              "z": -5.000000058430487e-08
+            },
+            {
+              "depth": 13.999998092651367,
+              "height": 4.199999809265137,
+              "width": 7.000003814697266,
+              "x": 222.5,
+              "y": 76.0,
+              "z": -4.632568550988481e-09
+            },
+            {
+              "depth": 13.999998092651367,
+              "height": 4.199999809265137,
+              "width": 7.000003814697266,
+              "x": 222.5,
+              "y": 106.0,
+              "z": -4.632568550988481e-09
+            },
+            {
+              "depth": 13.999998092651367,
+              "height": 4.199999809265137,
+              "width": 7.000003814697266,
+              "x": 222.5,
+              "y": 136.0,
+              "z": -4.632568550988481e-09
+            },
+            {
+              "depth": 14.000005722045898,
+              "height": 4.199999809265137,
+              "width": 7.000003814697266,
+              "x": 222.5,
+              "y": 166.0,
+              "z": -4.632568550988481e-09
+            }
+          ],
+          "warning": ""
+        }
+      ]
+    }
+  },
+  "mainboard_alignment": {
+    "native_step_sha256": "ae7c367b31fb37409de8968619ead885995b42f2a717672a963eff95a82beeac",
+    "assembly_step_sha256": "9225067e541269a15c2b6ba03ea5ee025e0fbe964a63d28e261e6edc02a8333c",
+    "mount_axes_xz_mm": [
+      [
+        -53.35,
+        62.5
+      ],
+      [
+        -38.9,
+        119.2
+      ],
+      [
+        46.0,
+        119.2
+      ],
+      [
+        53.2,
+        62.45
+      ]
+    ],
+    "max_nominal_mount_axis_offset_mm": 0.0,
+    "rear_panel_inner_to_standoff_seat_mm": 5.0,
+    "standoff_height_mm": 18.0,
+    "min_nominal_io_projection_clearance_mm": 0.98641,
+    "io_recess_mm": {
+      "DC": 6.95,
+      "USB-C": 6.95,
+      "SW2": 6.04007,
+      "HDMI": 6.0,
+      "USB-A": 5.6,
+      "2.5GbE": 5.65,
+      "1GbE": 5.65
+    }
+  }
+}

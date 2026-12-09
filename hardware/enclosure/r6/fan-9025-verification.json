@@ -1,0 +1,128 @@
+{
+  "fan_size_mm": [
+    92.0,
+    92.0,
+    25.0
+  ],
+  "fan_center_xz_mm": [
+    0,
+    84.0
+  ],
+  "fan_hole_pitch_mm": 82.5,
+  "fan_mount_centers_xz_mm": [
+    [
+      -41.25,
+      42.75
+    ],
+    [
+      -41.25,
+      125.25
+    ],
+    [
+      41.25,
+      42.75
+    ],
+    [
+      41.25,
+      125.25
+    ]
+  ],
+  "nominal_fan_pass_hole_mm": 4.3,
+  "panel_thickness_mm": 3.5,
+  "panel_insert_bore_mm": [
+    4.0,
+    3.1
+  ],
+  "screw_length_mm": 30.0,
+  "spacer_mm": 2.5,
+  "screw_engagement_mm": 2.5,
+  "screw_tip_to_panel_inner_face_mm": 1.0,
+  "grille_holes": 19,
+  "grille_rows": [
+    1,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    1
+  ],
+  "grille_open_area_mm2": 2417.83,
+  "grille_max_radius_mm": 35.26,
+  "grille_reference_aperture_diameter_mm": 84.0,
+  "grille_web_mm": 2.4,
+  "mesh": {
+    "bounds_mm": [
+      [
+        -60.6,
+        -0.0,
+        -0.0
+      ],
+      [
+        60.6,
+        171.0,
+        88.35
+      ]
+    ],
+    "triangles": 42696
+  },
+  "bambu_studio": {
+    "bambu_studio_version": "02.08.02.61",
+    "front_base_petg": {
+      "file": {
+        "filename": "CyberMachine-r6-9025-front-base-p1s-petg.3mf",
+        "size_bytes": 449274,
+        "sha256": "5f8b80048661343f2ed53c29e7f44ef1b351f8dc8c33fe53cf437b487ac52857"
+      },
+      "project_settings": {
+        "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+        "filament_type": [
+          "PETG"
+        ],
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "enable_support": "1",
+        "sparse_infill_density": "15%",
+        "brim_type": "auto_brim",
+        "curr_bed_type": "Textured PEI Plate"
+      },
+      "plates": [
+        {
+          "name": "01 9025 L-shaped front and base",
+          "part_count": 1,
+          "input_stl": [
+            {
+              "filename": "CyberMachine-r6-9025-front-base.stl",
+              "size_bytes": 2134884,
+              "sha256": "889b6d3b9386a598832d6e2bc99e15b4e5120f10559f36873665a27daf0a9e06"
+            }
+          ],
+          "object_brim": {
+            "brim_type": "outer_only",
+            "brim_width": "6"
+          },
+          "estimated_seconds": 11116,
+          "estimated_petg_g": 71.71,
+          "support_seconds": 601,
+          "bridge_seconds": 761,
+          "bbox_mm": [
+            {
+              "depth": 171.0,
+              "height": 88.3499984741211,
+              "width": 121.19999694824219,
+              "x": 67.4000015258789,
+              "y": 42.5,
+              "z": -3.7060544855194166e-08
+            }
+          ],
+          "warning": ""
+        }
+      ]
+    }
+  }
+}

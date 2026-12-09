@@ -26,6 +26,17 @@ CyberMachine 是一个 NAS 设备硬件设计仓库，保存机箱结构、可�
 | R1 | CAD 源码、机箱 STEP、3MF、STL、装配说明与数字验证报告 | 有几何、干涉、网格与切片历史记录；已有安装问题反馈，未完成实物验收 |
 | R2 | 交互结构图、每盘四点固定示意、五章 3D 装配教学与练习、操作预览及数字审计 | 主板采用原厂 STEP；尚无 R2 制造 STEP、打印项目或实物试装 |
 | R3 Final 2026-11-24 | [独立装配指南](docs/design/r3/final-guide.md)、[五盘原生3MF](hardware/enclosure/r3/print/CyberMachine-r3-final-20261124-p1s-petg.3mf)、[总成STEP](hardware/enclosure/r3/cad/CyberMachine-r3-final-20261124-enclosure.step)、[STL ZIP](hardware/enclosure/r3/print/CyberMachine-r3-final-20261124-stl.zip)、[3D审阅](docs/design/r3/index.html) | 9件主体、5盘P1S/PETG数字定稿；实物打印、配合、强度与散热待验证 |
+| R4 结构细化 | [拆装说明与参数 CAD](hardware/enclosure/r4/README.md)、[整机分件 3MF](hardware/enclosure/r4/README.md#分件打印工程) | 166 × 166 × 161.8 mm，单开口顶框、双轴对称盘笼和方形磁吸网罩。整机 7 盘 15 件。托架配合、热插拔和散热待实测 |
+| R5 蜂窝机箱 | [设计与打印说明](hardware/enclosure/r5/README.md)、[实体 STEP](hardware/enclosure/r5/cad/CyberMachine-r5-enclosure.step)、[PETG 四盘 3MF](hardware/enclosure/r5/print/CyberMachine-r5-p1s-petg.3mf)、[TPU 脚垫 3MF](hardware/enclosure/r5/print/CyberMachine-r5-p1s-tpu-feet.3mf) | 外置 1225 前扇，L 形顶盖中央通风。四个圆脚座从底板内侧固定，底面粘贴 TPU。通过实体、网格和离线切片检查，实物配合待验 |
+| R6 五盘上抽候选 | [结构与试配说明](hardware/enclosure/r6/README.md)、[总成 STEP](hardware/enclosure/r6/CyberMachine-r6-tray-enclosure.step)、[整机 3MF](hardware/enclosure/r6/CyberMachine-r6-tray-135-rectangular-entry-p1s-petg.3mf)、[首盘试配 3MF](hardware/enclosure/r6/CyberMachine-r6-tray-135-rectangular-entry-first-bay-fit-p1s-petg.3mf)、[9025 前板](hardware/enclosure/r6/README.md#9025-风扇前板) | 按 135 mm Dell 托架设计，壳体高 171 mm。盘笼顶部开矩形缺口，底部铜套台名义净空 0.10 mm。实物复试待完成 |
+| R7 方形一体壳候选 | [设计和装配说明](hardware/enclosure/r7/README.md)、[总成 STEP](hardware/enclosure/r7/CyberMachine-r7-assembly.step)、[整机 3MF](hardware/enclosure/r7/CyberMachine-r7-p1s-petg.3mf)、[首仓试配 3MF](hardware/enclosure/r7/CyberMachine-r7-first-bay-fit-p1s-petg.3mf) | 152 × 152 × 179 mm，内置 1225 风扇。五仓盘笼左右各四颗沉头螺丝，顶盖四面各两颗。CAD 与切片通过，实物试配待完成 |
+| R7 横放候选 | [结构与打印资料](hardware/enclosure/r7/horizontal.md)、[磁吸盖试配 3MF](hardware/enclosure/r7/horizontal/CyberMachine-r7-horizontal-lid-fit-p1s-petg.3mf) | 152 × 191 × 152 mm，6 mm 前后板、1.2 mm 端缘倒角与 0.4 mm 前后板蜂窝倒角，19 孔磁吸盖。I/O 朝上，五盘前抽。底面 1225 风扇居中，四个外侧沉头通孔对锁 |
+| R7 横放杯头螺丝版 | [结构与装配](hardware/enclosure/r7/horizontal-screws.md)、[框体与前面板 3MF](hardware/enclosure/r7/horizontal-screws/CyberMachine-r7-horizontal-screws-p1s-petg.3mf) | 19 孔蜂窝前盖，四角 M3 × 10 杯头固定。底扇居中，采用外侧沉头通孔，沿用已有盘笼 |
+| R7 横放 OLED 前盖 | [螺丝版结构与试配](hardware/enclosure/r7/horizontal-oled-direct.md)、[单件前盖 3MF](hardware/enclosure/r7/horizontal-oled-direct/CyberMachine-r7-horizontal-oled-direct-fit-p1s-petg.3mf)、[压片版](hardware/enclosure/r7/horizontal-oled.md) | 6 mm 前盖，四角 M3 × 10 沉头固定，窗框薄边 1.50 mm，盘笼前方设 60 个外口倒角蜂窝孔。沿用横放螺丝版框体 |
+| R7 横放 SATA 盘笼试配 | [结构与试配步骤](hardware/enclosure/r7/horizontal-oled-direct.md#sata-盘笼试配) | 插入行程增加 6.50 mm。五仓盘笼及可固定的首仓试件通过 CAD 与切片检查。实物插合和锁止待验证 |
+| R7 横放平后板换装 | [装配与打印](hardware/enclosure/r7/horizontal-oled-direct.md#平后板换装壳体)、[外壳单件 3MF](hardware/enclosure/r7/horizontal-flat-rear/CyberMachine-r7-horizontal-flat-rear-shell-p1s-petg.3mf) | 18 mm 铜柱直装。复用已有五仓盘笼和 OLED 前盖。外壳切片通过，SATA 实物插合待验证 |
+| R8 方形一体壳候选 | [设计与装配](hardware/enclosure/r8/README.md)、[总成 STEP](hardware/enclosure/r8/CyberMachine-r8-assembly.step)、[PETG 三盘 3MF](hardware/enclosure/r8/CyberMachine-r8-p1s-petg.3mf)、[TPU 脚垫 3MF](hardware/enclosure/r8/CyberMachine-r8-feet-p1s-tpu.3mf) | 壳体 148 × 148 × 138 mm，四个内锁圆锥台脚垫，内置 1225。实物试装待验证 |
+| R8 OLED 蜂窝盖 | [换装说明](hardware/enclosure/r8/README.md#oled-蜂窝盖板)、[盖板单盘 3MF](hardware/enclosure/r8/CyberMachine-r8-oled-lid-p1s-petg.3mf) | 5 mm 盖板，49 孔外口倒角蜂窝。与 R8 实心盖共用四角沉头接口 |
 
 R1 托脚方案与 R2 四点螺丝固定方案有区别。使用 R1 打印资料时按 R1 装配说明操作，交互图的展示位移不能作为装配行程。
 
@@ -60,6 +71,17 @@ R1 托脚方案与 R2 四点螺丝固定方案有区别。使用 R1 打印资料
 │   ├── src/                  # 参数CAD与候选验证；输出写入outputs/
 │   ├── cad/                  # R3 Final 2026-11-24总成STEP
 │   └── print/                # 同轮五盘3MF、STL ZIP和盘清单
+├── hardware/enclosure/r4/
+│   ├── README.md             # 拆装顺序、单盘试配与数字验证
+│   ├── print/                # PETG、TPU 和试配 3MF 与盘清单
+│   └── src/                  # 整机、检修视图与试配件 CAD
+├── hardware/enclosure/r5/
+│   ├── cad/                  # 蜂窝主体与前面板 STEP
+│   ├── print/                # P1S/PETG 三盘 3MF、STL 与盘清单
+│   └── src/                  # 蜂窝参数与几何验证
+├── hardware/enclosure/r6/    # 倒置壳体、五盘套筒与首盘试配件
+├── hardware/enclosure/r7/    # 等厚五盘机箱，含立放、横放蜂窝盖及 OLED 前盖
+├── hardware/enclosure/r8/    # 一体风扇前壁、硬盘侧沉头盖、内锁脚座与 TPU 圆片
 ├── docs/
 │   ├── assembly/r1.md        # 装配、五金与打印说明
 │   ├── assembly/r2/          # 离线三维教程、模型、源码与 30 秒预览
@@ -74,7 +96,7 @@ R1 托脚方案与 R2 四点螺丝固定方案有区别。使用 R1 打印资料
     └── r3/                   # 新读取主板的净空与候选设计验证
 ```
 
-目录与普通文件名使用英文；Python 文件名使用下划线，其他普通文件使用连字符。独立下载的模型与打印文件带对应的 `CyberMachine-r1-` 或 `CyberMachine-r3-final-20261124-` 前缀。
+目录与普通文件名使用英文。Python 文件名使用下划线，其他普通文件使用连字符。独立下载的模型与打印文件带对应的版本前缀。
 
 ## 文件入口
 

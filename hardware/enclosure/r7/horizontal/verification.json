@@ -1,0 +1,1050 @@
+{
+  "shell_width_depth_height_mm": [
+    152.0,
+    191.0,
+    152.0
+  ],
+  "installed_width_depth_height_mm": [
+    152.0,
+    216.0,
+    168.0
+  ],
+  "wall_thickness_mm": 4.0,
+  "front_and_rear_panel_thickness_mm": 6.0,
+  "end_perimeter_chamfer_mm": 1.2,
+  "rear_honeycomb_holes": 37,
+  "rear_honeycomb_corner_to_corner_mm": 12.0,
+  "rear_honeycomb_exterior_chamfer_mm": 0.4,
+  "rear_honeycomb_throat_web_mm": 2.4,
+  "rear_honeycomb_outer_min_web_mm": 1.6,
+  "rear_honeycomb_keepout_min_gap_mm": 10.189,
+  "shell_corner_chamfer_mm": 4.0,
+  "cover_edge_inset_mm": 0.2,
+  "front_rim_inner_chamfer_mm": 10.0,
+  "front_rim_corner_to_cage_path_mm": 0.513,
+  "cage_corner_chamfer_mm": 9.0,
+  "corner_chamfer_angle_deg": 45,
+  "foot_centers_xz_mm": [
+    [
+      -56.5,
+      24.0
+    ],
+    [
+      -56.5,
+      170.0
+    ],
+    [
+      56.5,
+      24.0
+    ],
+    [
+      56.5,
+      170.0
+    ]
+  ],
+  "foot_shape": "conical frustum",
+  "foot_mount_diameter_mm": 19.0,
+  "foot_base_diameter_mm": 13.0,
+  "foot_height_mm": 14.4,
+  "foot_pad_diameter_mm": 11.0,
+  "foot_pad_thickness_mm": 2.0,
+  "cage_wall_and_partition_mm": [
+    5.0,
+    3.2
+  ],
+  "tray_length_mm": 135.0,
+  "tray_count": 5,
+  "cage_floor_bearing_gap_mm": 0.2,
+  "cage_mounts": {
+    "count": 8,
+    "centers_axis_side_tangent_z_mm": [
+      [
+        0,
+        -1,
+        -57.974999999999994,
+        51.0
+      ],
+      [
+        0,
+        -1,
+        -57.974999999999994,
+        162.0
+      ],
+      [
+        0,
+        -1,
+        4.025000000000002,
+        51.0
+      ],
+      [
+        0,
+        -1,
+        4.025000000000002,
+        162.0
+      ],
+      [
+        0,
+        1,
+        -57.974999999999994,
+        51.0
+      ],
+      [
+        0,
+        1,
+        -57.974999999999994,
+        162.0
+      ],
+      [
+        0,
+        1,
+        4.025000000000002,
+        51.0
+      ],
+      [
+        0,
+        1,
+        4.025000000000002,
+        162.0
+      ]
+    ],
+    "thread_engagement_before_clamping_mm": 3.5,
+    "thread_engagement_at_shim_mm": 3.6,
+    "min_insert_bore_to_tray_path_mm": 10.402
+  },
+  "pcb": {
+    "native_solids": 730,
+    "native_envelope_mm": [
+      [
+        -56.7908,
+        -70.4,
+        11.5
+      ],
+      [
+        56.9158,
+        17.1503,
+        39.2997
+      ]
+    ],
+    "standoff_centers_mm": [
+      [
+        -53.35,
+        13.5
+      ],
+      [
+        -38.9,
+        -43.2
+      ],
+      [
+        46.0,
+        -43.2
+      ],
+      [
+        53.2,
+        13.550000000000004
+      ]
+    ],
+    "standoff_hole_mm": 2.7,
+    "sata_centers_x_mm": [
+      -48.9,
+      -27.4,
+      -5.9,
+      15.6,
+      37.1
+    ],
+    "sata_top_z_mm": 39.2996841168
+  },
+  "standoff_seat_to_pcb_mm": 18.0,
+  "standoff_pad_height_mm": 5.0,
+  "standoff_pad_diameter_mm": 9.0,
+  "standoff_back_panel_to_pad_mm": 11.0,
+  "standoff_clearance_bore_mm": 2.9,
+  "stand_off_gauge_max_body_diameter_mm": 5.5,
+  "front_rib_edges": 4,
+  "front_rib_location": "shell",
+  "front_rib_length_mm": 46.0,
+  "front_rib_width_mm": 1.8,
+  "front_rib_effective_insertion_mm": 1.4,
+  "front_rib_lead_chamfer_mm": 0.4,
+  "front_rib_per_side_clearance_mm": 0.3,
+  "front_rib_tip_clearance_mm": 0.4,
+  "cover_slot_depth_mm": 1.8,
+  "cover_slot_floor_thickness_mm": 3.0,
+  "front_honeycomb_holes": 19,
+  "front_honeycomb_rows": [
+    1,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    1
+  ],
+  "front_honeycomb_corner_to_corner_mm": 16.75,
+  "front_honeycomb_corner_radius_mm": 0.4,
+  "front_honeycomb_min_web_mm": 2.4,
+  "front_honeycomb_exterior_chamfer_mm": 0.4,
+  "front_honeycomb_outer_min_web_mm": 1.6,
+  "front_nominal_open_area_mm2": 3461.4,
+  "fan_size_mm": [
+    120,
+    120,
+    25
+  ],
+  "fan_mount_pitch_mm": 105,
+  "bottom_fan_mount_type": "outside countersunk through-bolt and inside nut",
+  "bottom_fan_center_x_depth_mm": [
+    0.0,
+    90.5
+  ],
+  "bottom_fan_shell_edge_margins_mm": [
+    32.5,
+    32.5
+  ],
+  "bottom_fan_hole_centers_x_depth_mm": [
+    [
+      -52.5,
+      38.0
+    ],
+    [
+      -52.5,
+      143.0
+    ],
+    [
+      52.5,
+      38.0
+    ],
+    [
+      52.5,
+      143.0
+    ]
+  ],
+  "bottom_fan_bore_diameter_mm": 4.5,
+  "bottom_fan_wall_thickness_mm": 4.0,
+  "bottom_fan_countersink_diameter_mm": 8.4,
+  "bottom_fan_countersink_included_angle_deg": 90,
+  "bottom_fan_countersink_depth_mm": 1.95,
+  "bottom_fan_remaining_bore_length_mm": 2.05,
+  "bottom_fan_head_gauge_diameter_mm": 8.0,
+  "bottom_fan_head_nominal_setback_mm": 0.2,
+  "bottom_fan_socket_gauge_diameter_mm": 10.0,
+  "cable_opening_mm": [
+    13.0,
+    8.0
+  ],
+  "io_gauges": [
+    "DC",
+    "USB-C",
+    "SW2",
+    "HDMI",
+    "USB-A",
+    "2.5GbE",
+    "1GbE"
+  ],
+  "magnet_pairs": 4,
+  "magnet_diameter_and_thickness_mm": [
+    5.0,
+    3.0
+  ],
+  "magnet_well_diameter_depth_mm": [
+    5.2,
+    3.15
+  ],
+  "magnet_centers_mm": [
+    [
+      -70.0,
+      -70.0
+    ],
+    [
+      -70.0,
+      70.0
+    ],
+    [
+      70.0,
+      -70.0
+    ],
+    [
+      70.0,
+      70.0
+    ]
+  ],
+  "magnet_pitch_mm": 140.0,
+  "magnet_well_min_checked_surround_mm": 1.6,
+  "mesh": {
+    "shell": {
+      "bounds_mm": [
+        [
+          -76.0,
+          -76.0,
+          0.0
+        ],
+        [
+          76.0,
+          76.0,
+          186.39999
+        ]
+      ],
+      "triangles": 62700
+    },
+    "lid": {
+      "bounds_mm": [
+        [
+          -75.8,
+          -75.8,
+          0.0
+        ],
+        [
+          75.8,
+          75.8,
+          6.0
+        ]
+      ],
+      "triangles": 15932
+    },
+    "cage": {
+      "bounds_mm": [
+        [
+          -71.4,
+          -70.875,
+          0.0
+        ],
+        [
+          71.4,
+          16.925,
+          133.0
+        ]
+      ],
+      "triangles": 4272
+    },
+    "foot": {
+      "bounds_mm": [
+        [
+          -9.49502,
+          -9.49875,
+          0.0
+        ],
+        [
+          9.5,
+          9.49875,
+          14.4
+        ]
+      ],
+      "triangles": 1856
+    },
+    "bay-fit": {
+      "bounds_mm": [
+        [
+          -71.4,
+          -70.875,
+          0.0
+        ],
+        [
+          -35.2,
+          16.925,
+          133.0
+        ]
+      ],
+      "triangles": 1808
+    },
+    "foot-pad": {
+      "bounds_mm": [
+        [
+          -5.5,
+          -5.5,
+          0.0
+        ],
+        [
+          5.5,
+          5.5,
+          2.0
+        ]
+      ],
+      "triangles": 332
+    }
+  },
+  "slicing": {
+    "preset_sources": {
+      "machine/Bambu Lab P1S 0.4 nozzle.json": "ce54a60c2b4677f6f64286e26967f133e2b54a91e2375cb5923940071ddee526",
+      "machine/fdm_bbl_3dp_001_common.json": "2ca207f457c1f9b3eb25a1801adb2eaa8ddc5620f5a8945abb51a3fcddab5e47",
+      "machine/fdm_machine_common.json": "26ef8ee697849323e67d8e1a9026c175cebe3397e38c5091dddb5cd3fc52e94c",
+      "machine/Bambu Lab P1S 0.4 nozzle template machine_start_gcode.json": "ecfedd58ee4775dec2dafe0a14c1adbcd1fe3c83d2f85e9a252cceec05d2730e",
+      "machine/Bambu Lab P1S 0.4 nozzle template machine_end_gcode.json": "766999ac6456c7ddd82aa47a3dbd9ef71d1e9333483305999b3530befe22ab7d",
+      "machine/Bambu Lab P1S 0.4 nozzle template time_lapse_gcode.json": "af84ee5b92597644c2a27ee45a0c811b748bcc8230b7c378a16d1fd405b46f44",
+      "machine/Bambu Lab P1S 0.4 nozzle template change_filament_gcode.json": "3194e4322c3b8953a187e11a0ccc198949244065fb5caf62a67443f8acc54dde",
+      "machine/Bambu Lab P1S 0.4 nozzle template layer_change_gcode.json": "f0ca694af70aec99a72501da294b8c73b8d655e8adab004325b27d2df83b98f1",
+      "filament/P1P/Generic PETG @BBL P1P.json": "a79a42593ac97ca140b839f3a6696bbe2a4328b380a4752204ae0fd47bd1d03a",
+      "filament/Generic PETG @base.json": "6f6c6f213537cf75ab87f5eae7454a876ca268208d70f6b241c5396224a95b1a",
+      "filament/fdm_filament_pet.json": "3ed1b36367fe6df800103a9deaaa036f9d79c7afda3f3a17514dff23aa96c7d8",
+      "filament/fdm_filament_common.json": "8c7105b7d59a28f600c43a946f067b8b4d707b9711c0bf6b88e9166e48878548",
+      "filament/fdm_filament_template_direct_dual.json": "e0f564b83f3ef70cce4de1401dd7cd855d6fbd834343cb8f4292f2a1ac3efc51",
+      "process/0.20mm Standard @BBL X1C.json": "e4d3f211b6ef87e9612c96f3ac2d18413e0610fff7eeb815a76420344a3b0a19",
+      "process/fdm_process_single_0.20.json": "cdda8d56d67f62a0faa892cb6efc605ebb5c745bf742f6ead4daaeb6627c182a",
+      "process/fdm_process_single_common.json": "05b38ac1318e465e817978b36da51754f928da0172738a20bb3a8d4a69eb4769",
+      "process/fdm_process_common.json": "d7981c4b92854f251b8697e1bb621c63fe393f263fb8024ab63c401525d543d7",
+      "filament/P1P/Generic TPU @BBL P1P.json": "082738a9734dfda0e76fd77c70c8e44c5cbe17124df44f7c3d538b2dc39d545a",
+      "filament/Generic TPU @base.json": "f17274cec89cd75aee576ec02c3fbd6e34bcacc452e673547b171fbac844fb53",
+      "filament/fdm_filament_tpu.json": "8fc12ed3883ae4419cad7300c28b7d9492c32c20831a820b4c030670fa1bdb49"
+    },
+    "projects": {
+      "p1s-petg": {
+        "file": {
+          "filename": "CyberMachine-r7-horizontal-p1s-petg.3mf",
+          "size_bytes": 973619,
+          "sha256": "a412786bcfb5c7c9cd5e06ec428e9cef1cdcaba600968000f3e0cc1024e501f9"
+        },
+        "project_settings": {
+          "print_settings_id": "CyberMachine R7 Horizontal PETG 0.20 4 walls",
+          "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+          "filament_type": [
+            "PETG"
+          ],
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "layer_height": "0.2",
+          "wall_loops": "4",
+          "sparse_infill_density": "25%",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_settings_id": [
+            "Generic PETG @BBL P1P"
+          ],
+          "version": "02.08.02.61",
+          "max_mesh_error_mm": 3.913525389975803e-06
+        },
+        "plates": [
+          {
+            "name": "01 One-piece shell",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-shell.stl",
+                "size_bytes": 3135084,
+                "sha256": "ad41c9d5a55446f0d3a368fb94a2725f5e83ec82b817bcc02a2858721431267a"
+              }
+            ],
+            "estimated_seconds": 53562,
+            "estimated_petg_g": 552.29,
+            "support_seconds": 2688,
+            "bridge_seconds": 740,
+            "deposited_path_bounds_mm": [
+              [
+                47.744,
+                40.56386911205538,
+                0.2
+              ],
+              [
+                208.256,
+                229.30876976987923,
+                186.4
+              ]
+            ],
+            "support_path_bounds_mm": [
+              [
+                77.4365890725341,
+                40.56386911205538,
+                0.2
+              ],
+              [
+                182.927,
+                229.30876976987923,
+                135.8
+              ]
+            ],
+            "estimated_support_deposited_g": 21.709,
+            "estimated_bridge_deposited_g": 5.508,
+            "bbox_mm": [
+              {
+                "depth": 152.0,
+                "height": 186.39999389648438,
+                "width": 152.0,
+                "x": 52.0,
+                "y": 52.0,
+                "z": -4.824218535759428e-08
+              }
+            ],
+            "warning": ""
+          },
+          {
+            "name": "02 Magnetic front cover",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-lid.stl",
+                "size_bytes": 796684,
+                "sha256": "f0ee230479c6ec2007362ddde538659aa7f0bf63117f91f4b6def47c757b8e3c"
+              }
+            ],
+            "estimated_seconds": 9119,
+            "estimated_petg_g": 81.81,
+            "support_seconds": 0,
+            "bridge_seconds": 810,
+            "deposited_path_bounds_mm": [
+              [
+                47.944,
+                45.944,
+                0.2
+              ],
+              [
+                208.056,
+                206.056,
+                6.0
+              ]
+            ],
+            "support_path_bounds_mm": null,
+            "estimated_support_deposited_g": 0,
+            "estimated_bridge_deposited_g": 6.127,
+            "bbox_mm": [
+              {
+                "depth": 151.60000610351562,
+                "height": 6.0,
+                "width": 151.60000610351562,
+                "x": 359.3999938964844,
+                "y": 52.19999694824219,
+                "z": -5.000000058430487e-08
+              }
+            ],
+            "warning": ""
+          },
+          {
+            "name": "03 Five-bay cage",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-cage.stl",
+                "size_bytes": 213684,
+                "sha256": "5d13e21f98329444680cc9a909690e54d7dc0e6782f25b8257bd5574837bbf26"
+              }
+            ],
+            "estimated_seconds": 36812,
+            "estimated_petg_g": 289.59,
+            "support_seconds": 947,
+            "bridge_seconds": 30,
+            "deposited_path_bounds_mm": [
+              [
+                51.244,
+                76.744,
+                0.2
+              ],
+              [
+                204.756,
+                175.256,
+                133.0
+              ]
+            ],
+            "support_path_bounds_mm": [
+              [
+                62.462654741953465,
+                135.11065474195345,
+                0.2
+              ],
+              [
+                183.11198018534702,
+                168.066,
+                128.8
+              ]
+            ],
+            "estimated_support_deposited_g": 10.031,
+            "estimated_bridge_deposited_g": 0.172,
+            "bbox_mm": [
+              {
+                "depth": 87.79999542236328,
+                "height": 133.0,
+                "width": 142.8000030517578,
+                "x": 56.599998474121094,
+                "y": -223.09999084472656,
+                "z": 0.0
+              }
+            ],
+            "warning": ""
+          },
+          {
+            "name": "04 Four PETG feet",
+            "part_count": 4,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              }
+            ],
+            "estimated_seconds": 2932,
+            "estimated_petg_g": 13.1,
+            "support_seconds": 0,
+            "bridge_seconds": 9,
+            "deposited_path_bounds_mm": [
+              [
+                98.76805100285102,
+                96.77807469126974,
+                0.2
+              ],
+              [
+                157.21794899714897,
+                155.22394899714897,
+                14.4
+              ]
+            ],
+            "support_path_bounds_mm": null,
+            "estimated_support_deposited_g": 0,
+            "estimated_bridge_deposited_g": 0.043,
+            "bbox_mm": [
+              {
+                "depth": 18.997514724731445,
+                "height": 14.399999618530273,
+                "width": 18.99502944946289,
+                "x": 405.7024841308594,
+                "y": -208.69876098632812,
+                "z": 7.34862837248329e-10
+              },
+              {
+                "depth": 18.997514724731445,
+                "height": 14.399999618530273,
+                "width": 18.99502944946289,
+                "x": 405.7024841308594,
+                "y": -168.69876098632812,
+                "z": 7.34862837248329e-10
+              },
+              {
+                "depth": 18.997514724731445,
+                "height": 14.399999618530273,
+                "width": 18.99502944946289,
+                "x": 445.7024841308594,
+                "y": -208.69876098632812,
+                "z": 7.34862837248329e-10
+              },
+              {
+                "depth": 18.997514724731445,
+                "height": 14.399999618530273,
+                "width": 18.99502944946289,
+                "x": 445.7024841308594,
+                "y": -168.69876098632812,
+                "z": 7.34862837248329e-10
+              }
+            ],
+            "warning": ""
+          }
+        ]
+      },
+      "lid-fit-p1s-petg": {
+        "file": {
+          "filename": "CyberMachine-r7-horizontal-lid-fit-p1s-petg.3mf",
+          "size_bytes": 179999,
+          "sha256": "3eb4c78fba23342538f8c032424998621bcf0fc4c2f3170457e101779af88f3f"
+        },
+        "project_settings": {
+          "print_settings_id": "CyberMachine R7 Horizontal PETG 0.20 4 walls",
+          "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+          "filament_type": [
+            "PETG"
+          ],
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "layer_height": "0.2",
+          "wall_loops": "4",
+          "sparse_infill_density": "25%",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_settings_id": [
+            "Generic PETG @BBL P1P"
+          ],
+          "version": "02.08.02.61",
+          "max_mesh_error_mm": 1.386721151241943e-07
+        },
+        "plates": [
+          {
+            "name": "01 Magnetic front cover fit",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-lid.stl",
+                "size_bytes": 796684,
+                "sha256": "f0ee230479c6ec2007362ddde538659aa7f0bf63117f91f4b6def47c757b8e3c"
+              }
+            ],
+            "estimated_seconds": 9124,
+            "estimated_petg_g": 81.81,
+            "support_seconds": 0,
+            "bridge_seconds": 810,
+            "deposited_path_bounds_mm": [
+              [
+                47.944,
+                45.944,
+                0.2
+              ],
+              [
+                208.056,
+                206.056,
+                6.0
+              ]
+            ],
+            "support_path_bounds_mm": null,
+            "estimated_support_deposited_g": 0,
+            "estimated_bridge_deposited_g": 6.127,
+            "bbox_mm": [
+              {
+                "depth": 151.60000610351562,
+                "height": 6.0,
+                "width": 151.60000610351562,
+                "x": 52.19999694824219,
+                "y": 52.19999694824219,
+                "z": -5.000000058430487e-08
+              }
+            ],
+            "warning": ""
+          }
+        ]
+      },
+      "first-bay-fit-p1s-petg": {
+        "file": {
+          "filename": "CyberMachine-r7-horizontal-first-bay-fit-p1s-petg.3mf",
+          "size_bytes": 49643,
+          "sha256": "be52b7b6161b30e4e3e1e59f8083d6ced43ef48aaaa92cabcfcea22f20b7ff84"
+        },
+        "project_settings": {
+          "print_settings_id": "CyberMachine R7 Horizontal PETG 0.20 4 walls",
+          "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+          "filament_type": [
+            "PETG"
+          ],
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "layer_height": "0.2",
+          "wall_loops": "4",
+          "sparse_infill_density": "25%",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_settings_id": [
+            "Generic PETG @BBL P1P"
+          ],
+          "version": "02.08.02.61",
+          "max_mesh_error_mm": 3.1476837136779068e-06
+        },
+        "plates": [
+          {
+            "name": "01 First-bay fit",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-bay-fit.stl",
+                "size_bytes": 90484,
+                "sha256": "f6eaf4b3d302dc0bc18a9ab1944958a9447d5fc77b65a6bad1e5a90ba5f5d95b"
+              }
+            ],
+            "estimated_seconds": 12436,
+            "estimated_petg_g": 90.98,
+            "support_seconds": 478,
+            "bridge_seconds": 11,
+            "deposited_path_bounds_mm": [
+              [
+                104.544,
+                76.744,
+                0.2
+              ],
+              [
+                151.456,
+                175.256,
+                133.0
+              ]
+            ],
+            "support_path_bounds_mm": [
+              [
+                115.72781677208391,
+                135.072,
+                0.2
+              ],
+              [
+                142.4,
+                168.066,
+                128.8
+              ]
+            ],
+            "estimated_support_deposited_g": 4.369,
+            "estimated_bridge_deposited_g": 0.062,
+            "bbox_mm": [
+              {
+                "depth": 87.80000305175781,
+                "height": 133.0,
+                "width": 36.20000457763672,
+                "x": 109.9000015258789,
+                "y": 84.10000610351562,
+                "z": 0.0
+              }
+            ],
+            "warning": ""
+          }
+        ]
+      },
+      "feet-p1s-petg": {
+        "file": {
+          "filename": "CyberMachine-r7-horizontal-feet-p1s-petg.3mf",
+          "size_bytes": 115201,
+          "sha256": "fb842cd2cc90a1e687bdb2f057919b4bab2d9fc39813598f220074919ce906c0"
+        },
+        "project_settings": {
+          "print_settings_id": "CyberMachine R7 Horizontal PETG 0.20 4 walls",
+          "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+          "filament_type": [
+            "PETG"
+          ],
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "layer_height": "0.2",
+          "wall_loops": "4",
+          "sparse_infill_density": "25%",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_settings_id": [
+            "Generic PETG @BBL P1P"
+          ],
+          "version": "02.08.02.61",
+          "max_mesh_error_mm": 2.363189697263124e-07
+        },
+        "plates": [
+          {
+            "name": "Four conical PETG feet",
+            "part_count": 4,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot.stl",
+                "size_bytes": 92884,
+                "sha256": "f7dd43d11bf757bbb33a83e0ec1f087ccb54a0d8702b37a2e97e0e03fc1c5f96"
+              }
+            ],
+            "estimated_seconds": 2932,
+            "estimated_petg_g": 13.1,
+            "support_seconds": 0,
+            "bridge_seconds": 9,
+            "deposited_path_bounds_mm": [
+              [
+                98.76805100285102,
+                96.77807469126974,
+                0.2
+              ],
+              [
+                157.21794899714897,
+                155.22394899714897,
+                14.4
+              ]
+            ],
+            "support_path_bounds_mm": null,
+            "estimated_support_deposited_g": 0,
+            "estimated_bridge_deposited_g": 0.043,
+            "bbox_mm": [
+              {
+                "depth": 18.99751091003418,
+                "height": 14.399999618530273,
+                "width": 18.995018005371094,
+                "x": 98.50249481201172,
+                "y": 98.5012435913086,
+                "z": 7.34862837248329e-10
+              },
+              {
+                "depth": 18.99750328063965,
+                "height": 14.399999618530273,
+                "width": 18.995018005371094,
+                "x": 98.50249481201172,
+                "y": 138.50125122070312,
+                "z": 7.34862837248329e-10
+              },
+              {
+                "depth": 18.99751091003418,
+                "height": 14.399999618530273,
+                "width": 18.995010375976562,
+                "x": 138.50250244140625,
+                "y": 98.5012435913086,
+                "z": 7.34862837248329e-10
+              },
+              {
+                "depth": 18.99750328063965,
+                "height": 14.399999618530273,
+                "width": 18.995010375976562,
+                "x": 138.50250244140625,
+                "y": 138.50125122070312,
+                "z": 7.34862837248329e-10
+              }
+            ],
+            "warning": ""
+          }
+        ]
+      },
+      "feet-p1s-tpu": {
+        "file": {
+          "filename": "CyberMachine-r7-horizontal-feet-p1s-tpu.3mf",
+          "size_bytes": 36655,
+          "sha256": "09d26407d13f82b67b069074a494a55e784c01a553d40c6e0a7efc87ba16fedd"
+        },
+        "project_settings": {
+          "print_settings_id": "CyberMachine R7 Horizontal TPU 0.20 4 walls",
+          "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+          "filament_type": [
+            "TPU"
+          ],
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "layer_height": "0.2",
+          "wall_loops": "4",
+          "sparse_infill_density": "25%",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_settings_id": [
+            "Generic TPU @BBL P1P"
+          ],
+          "version": "02.08.02.61",
+          "max_mesh_error_mm": 4.731445457650807e-09
+        },
+        "plates": [
+          {
+            "name": "Four TPU pads",
+            "part_count": 4,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-horizontal-foot-pad.stl",
+                "size_bytes": 16684,
+                "sha256": "a408129ba3c42a3d91bd85356e9db22fcb86f1027d6bdeed8410b94fd1a220bb"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot-pad.stl",
+                "size_bytes": 16684,
+                "sha256": "a408129ba3c42a3d91bd85356e9db22fcb86f1027d6bdeed8410b94fd1a220bb"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot-pad.stl",
+                "size_bytes": 16684,
+                "sha256": "a408129ba3c42a3d91bd85356e9db22fcb86f1027d6bdeed8410b94fd1a220bb"
+              },
+              {
+                "filename": "CyberMachine-r7-horizontal-foot-pad.stl",
+                "size_bytes": 16684,
+                "sha256": "a408129ba3c42a3d91bd85356e9db22fcb86f1027d6bdeed8410b94fd1a220bb"
+              }
+            ],
+            "estimated_seconds": 681,
+            "estimated_tpu_g": 1.04,
+            "support_seconds": 0,
+            "bridge_seconds": 0,
+            "deposited_path_bounds_mm": [
+              [
+                102.70268032358103,
+                100.70998332689783,
+                0.2
+              ],
+              [
+                153.28834614979013,
+                151.29080667069618,
+                2.0
+              ]
+            ],
+            "support_path_bounds_mm": null,
+            "estimated_support_deposited_g": 0,
+            "estimated_bridge_deposited_g": 0,
+            "bbox_mm": [
+              {
+                "depth": 11.0,
+                "height": 2.0,
+                "width": 11.0,
+                "x": 102.5,
+                "y": 102.5,
+                "z": 0.0
+              },
+              {
+                "depth": 11.0,
+                "height": 2.0,
+                "width": 11.0,
+                "x": 102.5,
+                "y": 142.5,
+                "z": 0.0
+              },
+              {
+                "depth": 11.0,
+                "height": 2.0,
+                "width": 11.0,
+                "x": 142.5,
+                "y": 102.5,
+                "z": 0.0
+              },
+              {
+                "depth": 11.0,
+                "height": 2.0,
+                "width": 11.0,
+                "x": 142.5,
+                "y": 142.5,
+                "z": 0.0
+              }
+            ],
+            "warning": ""
+          }
+        ]
+      }
+    }
+  },
+  "mainboard_alignment": {
+    "native_step_sha256": "ae7c367b31fb37409de8968619ead885995b42f2a717672a963eff95a82beeac",
+    "assembly_step_sha256": "f7f76fb0b0897ce76208d2875514364ce8e99fa0eacf6c882525409e0597ed62",
+    "mount_axes_xz_mm": [
+      [
+        -53.35,
+        62.5
+      ],
+      [
+        -38.9,
+        119.2
+      ],
+      [
+        46.0,
+        119.2
+      ],
+      [
+        53.2,
+        62.45
+      ]
+    ],
+    "max_nominal_mount_axis_offset_mm": 0.0,
+    "rear_panel_inner_to_standoff_seat_mm": 5.0,
+    "standoff_height_mm": 18.0,
+    "min_nominal_io_projection_clearance_mm": 0.98641,
+    "io_recess_mm": {
+      "DC": 6.95,
+      "USB-C": 6.95,
+      "SW2": 6.04007,
+      "HDMI": 6.0,
+      "USB-A": 5.6,
+      "2.5GbE": 5.65,
+      "1GbE": 5.65
+    }
+  }
+}

@@ -1,0 +1,881 @@
+{
+  "dimensions_mm": [
+    152.0,
+    152.0,
+    179.0
+  ],
+  "outer_panel_nominal_thickness_mm": 4.0,
+  "cage_wall_nominal_thickness_mm": 5.0,
+  "partition_thickness_mm": 3.2,
+  "partition_count": 4,
+  "tray_length_mm": 135.0,
+  "tray_top_recess_mm": 4.7,
+  "tray_guide_width_mm": 16.4,
+  "tray_gauge_width_mm": 15.4,
+  "cage_vertical_insertion_lateral_allowance_mm": 0.35,
+  "cage_rear_gap_mm": 1.125,
+  "cage_side_gap_mm": 0.6,
+  "cage_front_locator_gap_mm": 0.55,
+  "cage_retainers_clearance_mm": 0.3,
+  "board_vertical_service_allowance_xy_mm": 0.35,
+  "pcb": {
+    "native_solids": 730,
+    "native_envelope_mm": [
+      [
+        -56.7908,
+        -70.4,
+        11.5
+      ],
+      [
+        56.9158,
+        17.1503,
+        39.2997
+      ]
+    ],
+    "standoff_centers_mm": [
+      [
+        -53.35,
+        13.5
+      ],
+      [
+        -38.9,
+        -43.2
+      ],
+      [
+        46.0,
+        -43.2
+      ],
+      [
+        53.2,
+        13.550000000000004
+      ]
+    ],
+    "standoff_hole_mm": 2.7,
+    "sata_centers_x_mm": [
+      -48.9,
+      -27.4,
+      -5.9,
+      15.6,
+      37.1
+    ],
+    "sata_top_z_mm": 39.2996841168
+  },
+  "nominal_io_gauges": [
+    "DC",
+    "USB-C",
+    "SW2",
+    "HDMI",
+    "USB-A",
+    "2.5GbE",
+    "1GbE"
+  ],
+  "fan": {
+    "size_mm": [
+      120.0,
+      120.0,
+      25.0
+    ],
+    "pitch_mm": 105.0,
+    "center_z_mm": 104.0,
+    "screw_engagement_mm": 2.5,
+    "gap_fan_to_cage_mm": 30.075
+  },
+  "lid_fasteners": 8,
+  "external_fasteners": {
+    "fastener": "M3 × 8, 90 degree countersunk",
+    "countersink_diameter_mm": 6.2,
+    "pilot_diameter_mm": 3.4,
+    "screw_head_nominal_setback_mm": 0.1,
+    "insert_diameter_and_length_mm": [
+      4.2,
+      4.0
+    ],
+    "shim_outer_diameter_and_thickness_mm": [
+      7.0,
+      0.5
+    ],
+    "lid": {
+      "count": 8,
+      "centers_axis_side_tangent_z_mm": [
+        [
+          0,
+          -1,
+          34.0,
+          170.0
+        ],
+        [
+          0,
+          -1,
+          60.0,
+          170.0
+        ],
+        [
+          0,
+          1,
+          34.0,
+          170.0
+        ],
+        [
+          0,
+          1,
+          60.0,
+          170.0
+        ],
+        [
+          1,
+          -1,
+          -63.0,
+          170.0
+        ],
+        [
+          1,
+          -1,
+          63.0,
+          170.0
+        ],
+        [
+          1,
+          1,
+          -55.0,
+          170.0
+        ],
+        [
+          1,
+          1,
+          55.0,
+          170.0
+        ]
+      ],
+      "thread_engagement_before_clamping_mm": 3.55,
+      "thread_engagement_at_shim_mm": 3.6,
+      "min_insert_bore_to_tray_path_mm": 4.961
+    },
+    "cage": {
+      "count": 8,
+      "centers_axis_side_tangent_z_mm": [
+        [
+          0,
+          -1,
+          -64.475,
+          58.0
+        ],
+        [
+          0,
+          -1,
+          -64.475,
+          148.0
+        ],
+        [
+          0,
+          -1,
+          10.525000000000002,
+          58.0
+        ],
+        [
+          0,
+          -1,
+          10.525000000000002,
+          148.0
+        ],
+        [
+          0,
+          1,
+          -64.475,
+          58.0
+        ],
+        [
+          0,
+          1,
+          -64.475,
+          148.0
+        ],
+        [
+          0,
+          1,
+          10.525000000000002,
+          58.0
+        ],
+        [
+          0,
+          1,
+          10.525000000000002,
+          148.0
+        ]
+      ],
+      "thread_engagement_before_clamping_mm": 3.5,
+      "thread_engagement_at_shim_mm": 3.6,
+      "min_insert_bore_to_tray_path_mm": 11.1
+    }
+  },
+  "foot_positions_xy_mm": [
+    [
+      -58.0,
+      -61.0
+    ],
+    [
+      -58.0,
+      55.0
+    ],
+    [
+      58.0,
+      -61.0
+    ],
+    [
+      58.0,
+      55.0
+    ]
+  ],
+  "foot_driver_access_diameter_mm": 6.0,
+  "tray_sweeps_verified": 5,
+  "latch_gauges_verified": 5,
+  "mesh": {
+    "shell": {
+      "bounds_mm": [
+        [
+          -76.0,
+          -76.0,
+          0.0
+        ],
+        [
+          76.0,
+          76.0,
+          175.0
+        ]
+      ],
+      "triangles": 52404
+    },
+    "lid": {
+      "bounds_mm": [
+        [
+          -76.0,
+          -76.0,
+          0.0
+        ],
+        [
+          76.0,
+          76.0,
+          13.0
+        ]
+      ],
+      "triangles": 3072
+    },
+    "cage": {
+      "bounds_mm": [
+        [
+          -71.4,
+          -70.875,
+          0.0
+        ],
+        [
+          71.4,
+          16.925,
+          133.0
+        ]
+      ],
+      "triangles": 4248
+    },
+    "foot": {
+      "bounds_mm": [
+        [
+          -10.5,
+          -10.49502,
+          0.0
+        ],
+        [
+          10.5,
+          10.49502,
+          6.4
+        ]
+      ],
+      "triangles": 1124
+    },
+    "bay-fit": {
+      "bounds_mm": [
+        [
+          -71.4,
+          -70.875,
+          0.0
+        ],
+        [
+          -35.2,
+          16.925,
+          133.0
+        ]
+      ],
+      "triangles": 1796
+    }
+  },
+  "bambu_studio": {
+    "preset_sources": {
+      "machine/Bambu Lab P1S 0.4 nozzle.json": "ce54a60c2b4677f6f64286e26967f133e2b54a91e2375cb5923940071ddee526",
+      "machine/fdm_bbl_3dp_001_common.json": "2ca207f457c1f9b3eb25a1801adb2eaa8ddc5620f5a8945abb51a3fcddab5e47",
+      "machine/fdm_machine_common.json": "26ef8ee697849323e67d8e1a9026c175cebe3397e38c5091dddb5cd3fc52e94c",
+      "machine/Bambu Lab P1S 0.4 nozzle template machine_start_gcode.json": "ecfedd58ee4775dec2dafe0a14c1adbcd1fe3c83d2f85e9a252cceec05d2730e",
+      "machine/Bambu Lab P1S 0.4 nozzle template machine_end_gcode.json": "766999ac6456c7ddd82aa47a3dbd9ef71d1e9333483305999b3530befe22ab7d",
+      "machine/Bambu Lab P1S 0.4 nozzle template time_lapse_gcode.json": "af84ee5b92597644c2a27ee45a0c811b748bcc8230b7c378a16d1fd405b46f44",
+      "machine/Bambu Lab P1S 0.4 nozzle template change_filament_gcode.json": "3194e4322c3b8953a187e11a0ccc198949244065fb5caf62a67443f8acc54dde",
+      "machine/Bambu Lab P1S 0.4 nozzle template layer_change_gcode.json": "f0ca694af70aec99a72501da294b8c73b8d655e8adab004325b27d2df83b98f1",
+      "filament/P1P/Generic PETG @BBL P1P.json": "a79a42593ac97ca140b839f3a6696bbe2a4328b380a4752204ae0fd47bd1d03a",
+      "filament/Generic PETG @base.json": "6f6c6f213537cf75ab87f5eae7454a876ca268208d70f6b241c5396224a95b1a",
+      "filament/fdm_filament_pet.json": "3ed1b36367fe6df800103a9deaaa036f9d79c7afda3f3a17514dff23aa96c7d8",
+      "filament/fdm_filament_common.json": "8c7105b7d59a28f600c43a946f067b8b4d707b9711c0bf6b88e9166e48878548",
+      "filament/fdm_filament_template_direct_dual.json": "e0f564b83f3ef70cce4de1401dd7cd855d6fbd834343cb8f4292f2a1ac3efc51",
+      "process/0.20mm Standard @BBL X1C.json": "e4d3f211b6ef87e9612c96f3ac2d18413e0610fff7eeb815a76420344a3b0a19",
+      "process/fdm_process_single_0.20.json": "cdda8d56d67f62a0faa892cb6efc605ebb5c745bf742f6ead4daaeb6627c182a",
+      "process/fdm_process_single_common.json": "05b38ac1318e465e817978b36da51754f928da0172738a20bb3a8d4a69eb4769",
+      "process/fdm_process_common.json": "d7981c4b92854f251b8697e1bb621c63fe393f263fb8024ab63c401525d543d7"
+    },
+    "projects": {
+      "p1s-petg": {
+        "file": {
+          "filename": "CyberMachine-r7-p1s-petg.3mf",
+          "size_bytes": 713343,
+          "sha256": "44e8220162c20af3d2ed4088697b61e3b2e9c3391a383536a5208a2fab7bf392"
+        },
+        "project_settings": {
+          "print_settings_id": "CyberMachine R7 PETG 0.20 4 walls",
+          "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+          "filament_type": [
+            "PETG"
+          ],
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "layer_height": "0.2",
+          "wall_loops": "4",
+          "sparse_infill_density": "25%",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_settings_id": [
+            "Generic PETG @BBL P1P"
+          ],
+          "version": "02.08.02.61",
+          "max_mesh_error_mm": 3.862939450982594e-06
+        },
+        "plates": [
+          {
+            "name": "01 One-piece shell",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-shell.stl",
+                "size_bytes": 2620284,
+                "sha256": "b952cd85c2a83294811532b028ed3182395544575eb9351dccb9fac5d45236a4"
+              }
+            ],
+            "estimated_seconds": 53075,
+            "estimated_petg_g": 527.9,
+            "support_seconds": 4965,
+            "bridge_seconds": 879,
+            "deposited_path_bounds_mm": [
+              [
+                46.644,
+                21.878333111045805,
+                0.2
+              ],
+              [
+                209.356,
+                229.72826129715594,
+                175.0
+              ]
+            ],
+            "support_path_bounds_mm": [
+              [
+                77.32674613085534,
+                21.878333111045805,
+                0.2
+              ],
+              [
+                182.927,
+                229.72826129715594,
+                147.4
+              ]
+            ],
+            "estimated_support_deposited_g": 42.213,
+            "estimated_bridge_deposited_g": 6.521,
+            "bbox_mm": [
+              {
+                "depth": 152.0,
+                "height": 175.0,
+                "width": 152.0,
+                "x": 52.0,
+                "y": 52.0,
+                "z": 0.0
+              }
+            ],
+            "warning": ""
+          },
+          {
+            "name": "02 Top lid",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-lid.stl",
+                "size_bytes": 153684,
+                "sha256": "efee1d247e32accc4d4889826b7e0138786e8537e65b191e46f8e697a1113fe9"
+              }
+            ],
+            "estimated_seconds": 6529,
+            "estimated_petg_g": 58.11,
+            "support_seconds": 0,
+            "bridge_seconds": 603,
+            "deposited_path_bounds_mm": [
+              [
+                46.644,
+                44.644,
+                0.2
+              ],
+              [
+                209.356,
+                207.356,
+                13.0
+              ]
+            ],
+            "support_path_bounds_mm": null,
+            "estimated_support_deposited_g": 0,
+            "estimated_bridge_deposited_g": 4.51,
+            "bbox_mm": [
+              {
+                "depth": 152.0,
+                "height": 13.0,
+                "width": 151.99998474121094,
+                "x": 359.20001220703125,
+                "y": 52.0,
+                "z": 0.0
+              }
+            ],
+            "warning": ""
+          },
+          {
+            "name": "03 Five-bay cage",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-cage.stl",
+                "size_bytes": 212484,
+                "sha256": "35e097600c1c57bca7e69df7e7495abb20d4c18f9ebeebcdbe24ec3960bf86ef"
+              }
+            ],
+            "estimated_seconds": 37556,
+            "estimated_petg_g": 301.23,
+            "support_seconds": 947,
+            "bridge_seconds": 54,
+            "deposited_path_bounds_mm": [
+              [
+                51.244,
+                76.744,
+                0.2
+              ],
+              [
+                204.756,
+                175.256,
+                133.0
+              ]
+            ],
+            "support_path_bounds_mm": [
+              [
+                62.462654741953465,
+                135.11065474195345,
+                0.2
+              ],
+              [
+                183.11198018534702,
+                168.066,
+                128.8
+              ]
+            ],
+            "estimated_support_deposited_g": 10.031,
+            "estimated_bridge_deposited_g": 0.326,
+            "bbox_mm": [
+              {
+                "depth": 87.79999542236328,
+                "height": 133.0,
+                "width": 142.8000030517578,
+                "x": 56.599998474121094,
+                "y": -223.09999084472656,
+                "z": 0.0
+              }
+            ],
+            "warning": ""
+          },
+          {
+            "name": "04 Four PETG feet",
+            "part_count": 4,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-foot.stl",
+                "size_bytes": 56284,
+                "sha256": "4e76134bda5cff1340d840746b60bc5f63538f7b1de78a3fd1cb6d0be1a5e7de"
+              },
+              {
+                "filename": "CyberMachine-r7-foot.stl",
+                "size_bytes": 56284,
+                "sha256": "4e76134bda5cff1340d840746b60bc5f63538f7b1de78a3fd1cb6d0be1a5e7de"
+              },
+              {
+                "filename": "CyberMachine-r7-foot.stl",
+                "size_bytes": 56284,
+                "sha256": "4e76134bda5cff1340d840746b60bc5f63538f7b1de78a3fd1cb6d0be1a5e7de"
+              },
+              {
+                "filename": "CyberMachine-r7-foot.stl",
+                "size_bytes": 56284,
+                "sha256": "4e76134bda5cff1340d840746b60bc5f63538f7b1de78a3fd1cb6d0be1a5e7de"
+              }
+            ],
+            "estimated_seconds": 2030,
+            "estimated_petg_g": 9.41,
+            "support_seconds": 0,
+            "bridge_seconds": 54,
+            "deposited_path_bounds_mm": [
+              [
+                97.7024086395308,
+                95.70977758111658,
+                0.2
+              ],
+              [
+                158.28765911177075,
+                156.29058274178303,
+                6.4
+              ]
+            ],
+            "support_path_bounds_mm": null,
+            "estimated_support_deposited_g": 0,
+            "estimated_bridge_deposited_g": 0.243,
+            "bbox_mm": [
+              {
+                "depth": 20.990041732788086,
+                "height": 6.400000095367432,
+                "width": 20.999988555908203,
+                "x": 404.70001220703125,
+                "y": -209.6950225830078,
+                "z": 2.3162840534496354e-09
+              },
+              {
+                "depth": 20.990041732788086,
+                "height": 6.400000095367432,
+                "width": 20.999988555908203,
+                "x": 404.70001220703125,
+                "y": -169.6950225830078,
+                "z": 2.3162840534496354e-09
+              },
+              {
+                "depth": 20.990041732788086,
+                "height": 6.400000095367432,
+                "width": 20.999988555908203,
+                "x": 444.70001220703125,
+                "y": -209.6950225830078,
+                "z": 2.3162840534496354e-09
+              },
+              {
+                "depth": 20.990041732788086,
+                "height": 6.400000095367432,
+                "width": 20.999988555908203,
+                "x": 444.70001220703125,
+                "y": -169.6950225830078,
+                "z": 2.3162840534496354e-09
+              }
+            ],
+            "warning": ""
+          }
+        ]
+      },
+      "first-bay-fit-p1s-petg": {
+        "file": {
+          "filename": "CyberMachine-r7-first-bay-fit-p1s-petg.3mf",
+          "size_bytes": 49152,
+          "sha256": "6a37d9737202706754bbe4be5ea23ee315d445322987c3107624b447b0137462"
+        },
+        "project_settings": {
+          "print_settings_id": "CyberMachine R7 PETG 0.20 4 walls",
+          "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+          "filament_type": [
+            "PETG"
+          ],
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "layer_height": "0.2",
+          "wall_loops": "4",
+          "sparse_infill_density": "25%",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_settings_id": [
+            "Generic PETG @BBL P1P"
+          ],
+          "version": "02.08.02.61",
+          "max_mesh_error_mm": 3.1476837136779068e-06
+        },
+        "plates": [
+          {
+            "name": "01 First-bay fit",
+            "part_count": 1,
+            "input_stl": [
+              {
+                "filename": "CyberMachine-r7-bay-fit.stl",
+                "size_bytes": 89884,
+                "sha256": "138946d2d4c05cf410d241995837014ba6d6437988cc75c29f7f26e3507e73cf"
+              }
+            ],
+            "estimated_seconds": 12681,
+            "estimated_petg_g": 96.78,
+            "support_seconds": 458,
+            "bridge_seconds": 22,
+            "deposited_path_bounds_mm": [
+              [
+                104.544,
+                76.744,
+                0.2
+              ],
+              [
+                151.456,
+                175.256,
+                133.0
+              ]
+            ],
+            "support_path_bounds_mm": [
+              [
+                115.72781677208391,
+                135.072,
+                0.2
+              ],
+              [
+                142.4,
+                168.066,
+                128.8
+              ]
+            ],
+            "estimated_support_deposited_g": 4.369,
+            "estimated_bridge_deposited_g": 0.136,
+            "bbox_mm": [
+              {
+                "depth": 87.80000305175781,
+                "height": 133.0,
+                "width": 36.20000457763672,
+                "x": 109.9000015258789,
+                "y": 84.10000610351562,
+                "z": 0.0
+              }
+            ],
+            "warning": ""
+          }
+        ]
+      }
+    },
+    "latch_toolpaths": {
+      "count_unit": "positive-extrusion G-code moves crossing a latch-region bounding box",
+      "sleeve": [
+        {
+          "bay": 1,
+          "pocket_walls": {
+            "Outer wall": 101,
+            "Top surface": 19,
+            "Gap infill": 25,
+            "Support": 7,
+            "Support interface": 16
+          },
+          "roof": {
+            "Inner wall": 12,
+            "Overhang wall": 1,
+            "Outer wall": 3,
+            "Bridge": 2,
+            "Floating vertical shell": 4
+          },
+          "post_roof": {
+            "Inner wall": 48,
+            "Outer wall": 17,
+            "Floating vertical shell": 4,
+            "Internal solid infill": 9,
+            "Sparse infill": 44,
+            "Top surface": 20
+          }
+        },
+        {
+          "bay": 2,
+          "pocket_walls": {
+            "Outer wall": 101,
+            "Top surface": 20,
+            "Gap infill": 25,
+            "Support": 7,
+            "Support interface": 15
+          },
+          "roof": {
+            "Inner wall": 12,
+            "Overhang wall": 1,
+            "Outer wall": 3,
+            "Bridge": 2,
+            "Floating vertical shell": 4
+          },
+          "post_roof": {
+            "Inner wall": 48,
+            "Outer wall": 17,
+            "Floating vertical shell": 4,
+            "Internal solid infill": 8,
+            "Sparse infill": 47,
+            "Top surface": 20
+          }
+        },
+        {
+          "bay": 3,
+          "pocket_walls": {
+            "Outer wall": 101,
+            "Top surface": 20,
+            "Gap infill": 25,
+            "Support": 7,
+            "Support interface": 14
+          },
+          "roof": {
+            "Inner wall": 12,
+            "Overhang wall": 1,
+            "Outer wall": 3,
+            "Bridge": 2,
+            "Floating vertical shell": 4
+          },
+          "post_roof": {
+            "Inner wall": 48,
+            "Outer wall": 17,
+            "Floating vertical shell": 4,
+            "Internal solid infill": 8,
+            "Sparse infill": 45,
+            "Top surface": 21
+          }
+        },
+        {
+          "bay": 4,
+          "pocket_walls": {
+            "Outer wall": 101,
+            "Top surface": 19,
+            "Gap infill": 25,
+            "Support": 7,
+            "Support interface": 16
+          },
+          "roof": {
+            "Inner wall": 12,
+            "Overhang wall": 1,
+            "Outer wall": 3,
+            "Bridge": 2,
+            "Floating vertical shell": 4
+          },
+          "post_roof": {
+            "Inner wall": 48,
+            "Outer wall": 17,
+            "Floating vertical shell": 4,
+            "Internal solid infill": 8,
+            "Sparse infill": 43,
+            "Top surface": 20
+          }
+        },
+        {
+          "bay": 5,
+          "pocket_walls": {
+            "Outer wall": 101,
+            "Top surface": 19,
+            "Gap infill": 25,
+            "Support": 7,
+            "Support interface": 15
+          },
+          "roof": {
+            "Inner wall": 12,
+            "Overhang wall": 1,
+            "Outer wall": 3,
+            "Bridge": 2,
+            "Floating vertical shell": 4
+          },
+          "post_roof": {
+            "Inner wall": 48,
+            "Outer wall": 17,
+            "Floating vertical shell": 4,
+            "Internal solid infill": 9,
+            "Sparse infill": 45,
+            "Top surface": 20
+          }
+        }
+      ],
+      "first_bay_fit": [
+        {
+          "bay": 1,
+          "pocket_walls": {
+            "Outer wall": 101,
+            "Top surface": 19,
+            "Gap infill": 25,
+            "Support": 7,
+            "Support interface": 16
+          },
+          "roof": {
+            "Inner wall": 12,
+            "Overhang wall": 1,
+            "Outer wall": 3,
+            "Bridge": 2,
+            "Floating vertical shell": 4
+          },
+          "post_roof": {
+            "Inner wall": 48,
+            "Outer wall": 17,
+            "Floating vertical shell": 4,
+            "Internal solid infill": 9,
+            "Sparse infill": 44,
+            "Top surface": 20
+          }
+        }
+      ]
+    }
+  },
+  "reused_tpu_project": {
+    "file": {
+      "filename": "CyberMachine-r5-p1s-tpu-feet.3mf",
+      "size_bytes": 41708,
+      "sha256": "c6a624d358bd5ef8f08992ce1dfaa15626e74bd7d4b8812c50b8afbd840f9d73"
+    },
+    "estimated_seconds": 1107,
+    "estimated_tpu_g": 2.68,
+    "part_count": 4,
+    "warning": ""
+  },
+  "delivery_files": [
+    {
+      "filename": "CyberMachine-r7-foot.stl",
+      "size_bytes": 56284,
+      "sha256": "4e76134bda5cff1340d840746b60bc5f63538f7b1de78a3fd1cb6d0be1a5e7de"
+    },
+    {
+      "filename": "CyberMachine-r7-bay-fit.stl",
+      "size_bytes": 89884,
+      "sha256": "138946d2d4c05cf410d241995837014ba6d6437988cc75c29f7f26e3507e73cf"
+    },
+    {
+      "filename": "CyberMachine-r7-shell.stl",
+      "size_bytes": 2620284,
+      "sha256": "b952cd85c2a83294811532b028ed3182395544575eb9351dccb9fac5d45236a4"
+    },
+    {
+      "filename": "CyberMachine-r7-lid.stl",
+      "size_bytes": 153684,
+      "sha256": "efee1d247e32accc4d4889826b7e0138786e8537e65b191e46f8e697a1113fe9"
+    },
+    {
+      "filename": "CyberMachine-r7-cage.stl",
+      "size_bytes": 212484,
+      "sha256": "35e097600c1c57bca7e69df7e7495abb20d4c18f9ebeebcdbe24ec3960bf86ef"
+    },
+    {
+      "filename": "CyberMachine-r7-assembly.step",
+      "size_bytes": 8841436,
+      "sha256": "baf233e17387bc2eb02c9c21a72c7f025276dca048389c9452c88acba28d9cd3"
+    },
+    {
+      "filename": "CyberMachine-r7-preview.png",
+      "size_bytes": 681765,
+      "sha256": "9e975c11d2db4145e98d20e9d60c4a24421396d7f618321fe5040568eb4df023"
+    },
+    {
+      "filename": "CyberMachine-r7-p1s-petg.3mf",
+      "size_bytes": 713343,
+      "sha256": "44e8220162c20af3d2ed4088697b61e3b2e9c3391a383536a5208a2fab7bf392"
+    },
+    {
+      "filename": "CyberMachine-r7-first-bay-fit-p1s-petg.3mf",
+      "size_bytes": 49152,
+      "sha256": "6a37d9737202706754bbe4be5ea23ee315d445322987c3107624b447b0137462"
+    }
+  ]
+}

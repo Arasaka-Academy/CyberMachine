@@ -1,0 +1,180 @@
+{
+  "geometry": {
+    "fan_mm": [
+      120.0,
+      120.0,
+      25.0
+    ],
+    "fan_hole_pitch_mm": 105.0,
+    "fan_axis_z_mm": 93.5,
+    "fan_mount_projection_mm": 7.0,
+    "rear_projection_mm": 39.0,
+    "fan_frame_to_grille_mm": 4.0,
+    "fan_screw_washer_mm": 1.5,
+    "fan_screw_max_head_height_mm": 1.7,
+    "fan_screw_engagement_mm": 3.5,
+    "fan_screw_head_to_grille_mm": 0.8,
+    "cover_clearance_to_mount_top_and_bottom_mm": 0.3,
+    "cover_screw_length_mm": 6.0,
+    "clear_wire_passage_at_either_side_mm": [
+      4.0,
+      3.5
+    ],
+    "rear_io_gauge_top_mm": 28.5,
+    "rear_io_gauge_clearance_mm": 1.0,
+    "enclosure_with_shroud_mm": [
+      121.2,
+      131.2,
+      157.5
+    ],
+    "shroud_removal_envelope_overlap_mm3": 0,
+    "assembly_overlap_mm3": 0,
+    "grille_holes": 109,
+    "grille_open_area_mm2": 4760.43,
+    "print_meshes": {
+      "rear-fan-shell": {
+        "bounds_mm": [
+          [
+            -60.6,
+            -42.6,
+            0.0
+          ],
+          [
+            60.6,
+            46.1,
+            146.0
+          ]
+        ],
+        "triangles": 39050
+      },
+      "rear-fan-mount": {
+        "bounds_mm": [
+          [
+            -60.5,
+            -154.7,
+            0.0
+          ],
+          [
+            60.5,
+            -32.3,
+            7.0
+          ]
+        ],
+        "triangles": 4964
+      },
+      "rear-fan-shroud": {
+        "bounds_mm": [
+          [
+            -60.6,
+            -157.5,
+            0.0
+          ],
+          [
+            60.6,
+            -29.5,
+            38.6
+          ]
+        ],
+        "triangles": 4440
+      }
+    }
+  },
+  "slicing": {
+    "bambu_studio_version": "02.08.02.61",
+    "project": {
+      "file": {
+        "filename": "CyberMachine-r6-rear-fan-detachable-p1s-petg.3mf",
+        "size_bytes": 546745,
+        "sha256": "05302e7bcfcc5ff388a4ab4e8c6ab6d50e8d1fa328ca4a7950e0e1b38ac93c95"
+      },
+      "project_settings": {
+        "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+        "filament_type": [
+          "PETG"
+        ],
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "layer_height": "0.2",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "sparse_infill_density": "25%",
+        "curr_bed_type": "Textured PEI Plate"
+      },
+      "plates": [
+        {
+          "name": "01 Rear fan enclosure shell",
+          "part_count": 1,
+          "input_stl": [
+            {
+              "filename": "CyberMachine-r6-rear-fan-shell.stl",
+              "size_bytes": 1952584,
+              "sha256": "72d7573defe366fece7d1e58eed7c8397ad2182e0555ad465363aada9ff614f4"
+            }
+          ],
+          "estimated_seconds": 22992,
+          "estimated_petg_g": 209.14,
+          "bbox_mm": {
+            "depth": 88.69999694824219,
+            "height": 146.0,
+            "width": 121.19999694824219,
+            "x": 67.4000015258789,
+            "y": 83.6500015258789,
+            "z": 0.0
+          },
+          "support_seconds": 5145,
+          "bridge_seconds": 5,
+          "warning": ""
+        },
+        {
+          "name": "02 Rear fan mounting frame",
+          "part_count": 1,
+          "input_stl": [
+            {
+              "filename": "CyberMachine-r6-rear-fan-mount.stl",
+              "size_bytes": 248284,
+              "sha256": "a2d2a70eb14013afa1e883b666569e513f0be200a1835bb6dce4bdc61a4a9091"
+            }
+          ],
+          "estimated_seconds": 4001,
+          "estimated_petg_g": 31.55,
+          "bbox_mm": {
+            "depth": 122.39999389648438,
+            "height": 7.0,
+            "width": 120.99998474121094,
+            "x": 374.70001220703125,
+            "y": 66.80001068115234,
+            "z": 0.0
+          },
+          "support_seconds": 0,
+          "bridge_seconds": 238,
+          "warning": ""
+        },
+        {
+          "name": "03 Detachable rear fan shroud",
+          "part_count": 1,
+          "input_stl": [
+            {
+              "filename": "CyberMachine-r6-rear-fan-shroud.stl",
+              "size_bytes": 222084,
+              "sha256": "f4556658d0523afc6df0abc7c91b011b42beed156928815502c0c09d2cda7a0a"
+            }
+          ],
+          "estimated_seconds": 7366,
+          "estimated_petg_g": 59.28,
+          "bbox_mm": {
+            "depth": 128.0,
+            "height": 38.599998474121094,
+            "width": 121.19999694824219,
+            "x": 67.4000015258789,
+            "y": -243.1999969482422,
+            "z": -3.7060548407907845e-08
+          },
+          "support_seconds": 0,
+          "bridge_seconds": 316,
+          "warning": ""
+        }
+      ]
+    }
+  }
+}

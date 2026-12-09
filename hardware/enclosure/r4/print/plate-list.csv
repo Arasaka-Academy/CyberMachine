@@ -1,0 +1,11 @@
+工程,盘号,材料,零件,朝向与支撑,估时（秒）,耗材（克）
+CyberMachine-r4-p1s-print-parts.3mf,1,PETG,外壳 ×1,直立，树状支撑,38981,363.65
+CyberMachine-r4-p1s-print-parts.3mf,2,PETG,顶框 ×1,外表面朝下，树状支撑,8998,91.50
+CyberMachine-r4-p1s-print-parts.3mf,3,PETG,蜂窝底托 ×1,外表面朝下,11909,143.86
+CyberMachine-r4-p1s-print-parts.3mf,4,PETG,五盘一体盘笼 ×1,直立，树状支撑,16966,123.44
+CyberMachine-r4-p1s-print-parts.3mf,5,PETG,蜂窝磁吸网罩 ×2,外表面朝下,8287,70.87
+CyberMachine-r4-p1s-print-parts.3mf,6,PETG,120 mm 风扇转接板 ×1，硬脚座 ×4,转接板平放，脚座贴垫槽朝上,2500,17.41
+CyberMachine-r4-p1s-tpu-feet.3mf,1,TPU,TPU 防滑垫 ×4,平放，单独供料,1109,2.68
+CyberMachine-r4-p1s-fit-and-92mm.3mf,1,PETG,单盘试配件 ×1,直立，树状支撑,6211,13.77
+CyberMachine-r4-p1s-fit-and-92mm.3mf,2,PETG,后 I/O 试配件 ×1,直立，树状支撑,2390,7.33
+CyberMachine-r4-p1s-fit-and-92mm.3mf,3,PETG,92 mm 风扇转接板 ×1,平放，按选用风扇打印,2109,16.48

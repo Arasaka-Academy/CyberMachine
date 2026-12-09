@@ -1,0 +1,109 @@
+{
+  "installed_fit": {
+    "vent_holes": 49,
+    "vent_columns": 11,
+    "vent_nominal_width_mm": 12,
+    "outer_size_mm": [
+      123.461,
+      62.362
+    ],
+    "outer_chamfer_mm": 0.4,
+    "outer_chamfer_angle_deg": 45,
+    "outer_min_web_mm": 1.6,
+    "throat_min_web_mm": 2.4,
+    "throat_area_mm2": 4580.478,
+    "vent_to_screen_pocket_projected_gap_mm": 6.019,
+    "screen_glass_gap_mm": 0.25,
+    "fan_gap_mm": 2.275,
+    "drive_gap_mm": 2.275,
+    "verified_blind_pilots": 4,
+    "clear_vertical_lift_mm": 45,
+    "screen_window_mm": [
+      28.2,
+      28.2
+    ],
+    "lid_thickness_mm": 5
+  },
+  "stl_readback": {
+    "watertight": true,
+    "consistent_winding": true,
+    "bodies": 1,
+    "triangles": 15934
+  },
+  "fdm_mesh_check": {
+    "status": "ok",
+    "warning_rules": [
+      "printing.gap"
+    ]
+  },
+  "bambu_studio_reopen": {
+    "file": {
+      "filename": "CyberMachine-r8-oled-lid-p1s-petg.3mf",
+      "size_bytes": 185720,
+      "sha256": "b2fb98562be2c0b48394beb73907d456ff60b1f25ca0488c22f15f575e793f5b"
+    },
+    "project_settings": {
+      "print_settings_id": "CyberMachine R8 OLED PETG 0.20 4 walls",
+      "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+      "filament_type": [
+        "PETG"
+      ],
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "wall_loops": "4",
+      "sparse_infill_density": "25%",
+      "curr_bed_type": "Textured PEI Plate",
+      "support_type": "tree(auto)",
+      "filament_settings_id": [
+        "Generic PETG @BBL P1P"
+      ],
+      "version": "02.08.02.61",
+      "max_mesh_error_mm": 1.9567627020933287e-06
+    },
+    "plates": [
+      {
+        "name": "OLED honeycomb lid",
+        "part_count": 1,
+        "input_stl": [
+          {
+            "filename": "CyberMachine-r8-oled-lid.stl",
+            "size_bytes": 796784,
+            "sha256": "0dd6f6e6ac8789350bf5117629d621ace12122e7aee129bc92390fb494e8fce9"
+          }
+        ],
+        "estimated_seconds": 7960,
+        "estimated_petg_g": 65.51,
+        "support_seconds": 0,
+        "bridge_seconds": 550,
+        "deposited_path_bounds_mm": [
+          [
+            52.319,
+            50.319,
+            0.2
+          ],
+          [
+            203.681,
+            201.681,
+            5.0
+          ]
+        ],
+        "support_path_bounds_mm": null,
+        "estimated_support_deposited_g": 0,
+        "estimated_bridge_deposited_g": 4.109,
+        "bbox_mm": [
+          {
+            "depth": 147.59999084472656,
+            "height": 5.0,
+            "width": 147.60000610351562,
+            "x": 54.19999694824219,
+            "y": 54.20000076293945,
+            "z": 0.0
+          }
+        ],
+        "warning": ""
+      }
+    ]
+  }
+}

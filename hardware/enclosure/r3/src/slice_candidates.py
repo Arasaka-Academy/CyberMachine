@@ -1,5 +1,5 @@
 """[INPUT]: 最终CAD打印朝向清单与STL、本机Bambu Studio及完整BBL预设。
-[OUTPUT]: 保留对象支撑设置的五盘P1S/PETG工程、G-code与打印证据。
+[OUTPUT]: 五盘 P1S/PETG 工程、G-code 与打印证据，提供可指定材料的预设解析和刀路统计。
 [POS]: R3打印候选生成入口；仅离线切片，不连接设备或启动打印。
 [PROTOCOL]: Update this header on change, then check AGENTS.md
 """
@@ -31,7 +31,7 @@ def locate_slicer():
     return Path(found)
 
 
-def preset_bundle(base, output):
+def preset_bundle(base, output, *, filament_name='Generic PETG @BBL P1P'):
     files = {}
     for path in sorted(base.rglob('*.json')):
         try:
@@ -57,7 +57,7 @@ def preset_bundle(base, output):
         return result
 
     machine = flatten('Bambu Lab P1S 0.4 nozzle')
-    filament = flatten('Generic PETG @BBL P1P')
+    filament = flatten(filament_name)
     filament.update(name='CyberMachine R3 Generic PETG comparison',
                     compatible_printers=['Bambu Lab P1S 0.4 nozzle'])
     process = flatten('0.20mm Standard @BBL X1C')
@@ -76,7 +76,7 @@ def preset_bundle(base, output):
     return inputs
 
 
-def gcode_features(path):
+def gcode_features(path, *, material='PETG'):
     text = path.read_text()
     times = re.search(r'^; model printing time: (.*?); total estimated time: (.*?)$', text, re.M)
     assert times, 'G-code缺少时间估算'
@@ -89,7 +89,7 @@ def gcode_features(path):
     density = float(re.search(r'^; filament_density(?::| =)\s*([\d.]+)', text, re.M)[1])
     diameter = float(re.search(r'^; filament_diameter(?::| =)\s*([\d.]+)', text, re.M)[1])
     assert re.search(r'^; printer_model = Bambu Lab P1S$', text, re.M)
-    assert re.search(r'^; filament_type = PETG$', text, re.M)
+    assert re.search(r'^; filament_type = ' + re.escape(material) + r'$', text, re.M)
     assert re.search(r'^; nozzle_diameter = 0.4$', text, re.M)
     assert re.search(r'^; layer_height = 0.2$', text, re.M)
     flow = re.findall(r'^M221\s+S([\d.]+)', text, re.M)

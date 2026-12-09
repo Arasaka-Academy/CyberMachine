@@ -1,0 +1,237 @@
+{
+  "baseline_step_sha256": "ad9bec9024722b1a863c7bdbaa897cee04a6f2b8a9dc48e2d77c70ce3597b0e0",
+  "board_step_sha256": "ae7c367b31fb37409de8968619ead885995b42f2a717672a963eff95a82beeac",
+  "shell_dimensions_mm": [
+    152.0,
+    179.5,
+    152.0
+  ],
+  "rear_outer_y_mm": 9.5,
+  "rear_inner_y_mm": 15.5,
+  "rear_wall_mm": 6.0,
+  "standoff_mm": 18.0,
+  "standoff_pad_mm": 0,
+  "board_shift_towards_cage_mm": 6.5,
+  "board_mount_pass_through_mm": 2.9,
+  "board_mount_countersink_mm": 5.3,
+  "native_pcb": {
+    "native_solids": 730,
+    "native_envelope_mm": [
+      [
+        -56.7908,
+        -70.4,
+        18.0
+      ],
+      [
+        56.9158,
+        17.1503,
+        45.7997
+      ]
+    ],
+    "standoff_centers_mm": [
+      [
+        -53.35,
+        13.5
+      ],
+      [
+        -38.9,
+        -43.2
+      ],
+      [
+        46.0,
+        -43.2
+      ],
+      [
+        53.2,
+        13.550000000000004
+      ]
+    ],
+    "standoff_hole_mm": 2.7,
+    "sata_centers_x_mm": [
+      -48.9,
+      -27.4,
+      -5.9,
+      15.6,
+      37.1
+    ],
+    "sata_top_z_mm": 45.7996841168
+  },
+  "board_insertion_shell_gap_mm": 1.25,
+  "io_plug_gauge_min_gap_mm": {
+    "DC": 0.4,
+    "USB-C": 0.4,
+    "SW2": 0.4,
+    "HDMI": 0.4,
+    "USB-A": 0.4,
+    "2.5GbE": 0.4,
+    "1GbE": 0.4
+  },
+  "min_io_opening_to_rear_inner_plane_mm": 0.51,
+  "cage": {
+    "count": 8,
+    "centers_axis_side_tangent_z_mm": [
+      [
+        0,
+        -1,
+        -57.974999999999994,
+        51.0
+      ],
+      [
+        0,
+        -1,
+        -57.974999999999994,
+        162.0
+      ],
+      [
+        0,
+        -1,
+        4.025000000000002,
+        51.0
+      ],
+      [
+        0,
+        -1,
+        4.025000000000002,
+        162.0
+      ],
+      [
+        0,
+        1,
+        -57.974999999999994,
+        51.0
+      ],
+      [
+        0,
+        1,
+        -57.974999999999994,
+        162.0
+      ],
+      [
+        0,
+        1,
+        4.025000000000002,
+        51.0
+      ],
+      [
+        0,
+        1,
+        4.025000000000002,
+        162.0
+      ]
+    ],
+    "thread_engagement_before_clamping_mm": 3.5,
+    "thread_engagement_at_shim_mm": 3.6,
+    "min_insert_bore_to_tray_path_mm": 10.402
+  },
+  "case_screw": "M3 \u00d7 10, 90\u00b0 countersunk, nominal \u00d86.0 mm head",
+  "case_screw_count": 4,
+  "case_screw_pitch_mm": 140.0,
+  "case_screw_through_diameter_mm": 3.9,
+  "case_screw_countersink_diameter_mm": 6.2,
+  "case_screw_head_setback_mm": 0.1,
+  "case_screw_thread_overlap_mm": 3.9,
+  "bays": [
+    {
+      "bay": 1,
+      "guide_stop_y_mm": 41.8,
+      "socket_entry_y_mm": 44.099734,
+      "estimated_tip_entry_mm": 2.3,
+      "estimated_tip_to_slot_floor_mm": 1.7,
+      "closed_handle_to_cover_mm": 8.7
+    },
+    {
+      "bay": 2,
+      "guide_stop_y_mm": 41.8,
+      "socket_entry_y_mm": 44.099734,
+      "estimated_tip_entry_mm": 2.3,
+      "estimated_tip_to_slot_floor_mm": 1.7,
+      "closed_handle_to_cover_mm": 8.7
+    },
+    {
+      "bay": 3,
+      "guide_stop_y_mm": 41.8,
+      "socket_entry_y_mm": 44.099734,
+      "estimated_tip_entry_mm": 2.3,
+      "estimated_tip_to_slot_floor_mm": 1.7,
+      "closed_handle_to_cover_mm": 8.7
+    },
+    {
+      "bay": 4,
+      "guide_stop_y_mm": 41.8,
+      "socket_entry_y_mm": 44.099734,
+      "estimated_tip_entry_mm": 2.3,
+      "estimated_tip_to_slot_floor_mm": 1.7,
+      "closed_handle_to_cover_mm": 8.7
+    },
+    {
+      "bay": 5,
+      "guide_stop_y_mm": 41.8,
+      "socket_entry_y_mm": 44.099734,
+      "estimated_tip_entry_mm": 2.3,
+      "estimated_tip_to_slot_floor_mm": 1.7,
+      "closed_handle_to_cover_mm": 8.7
+    }
+  ],
+  "rear_honeycomb_holes": 37,
+  "rear_honeycomb_corner_to_corner_mm": 12.0,
+  "rear_honeycomb_exterior_chamfer_mm": 0.4,
+  "rear_honeycomb_throat_web_mm": 2.4,
+  "rear_honeycomb_outer_min_web_mm": 1.6,
+  "rear_honeycomb_keepout_min_gap_mm": 10.189,
+  "bottom_fan_mount_type": "outside countersunk through-bolt and inside nut",
+  "bottom_fan_center_x_depth_mm": [
+    0.0,
+    96.25
+  ],
+  "bottom_fan_shell_edge_margins_mm": [
+    26.75,
+    26.75
+  ],
+  "bottom_fan_hole_centers_x_depth_mm": [
+    [
+      -52.5,
+      43.75
+    ],
+    [
+      -52.5,
+      148.75
+    ],
+    [
+      52.5,
+      43.75
+    ],
+    [
+      52.5,
+      148.75
+    ]
+  ],
+  "bottom_fan_bore_diameter_mm": 4.5,
+  "bottom_fan_wall_thickness_mm": 4.0,
+  "bottom_fan_countersink_diameter_mm": 8.4,
+  "bottom_fan_countersink_included_angle_deg": 90,
+  "bottom_fan_countersink_depth_mm": 1.95,
+  "bottom_fan_remaining_bore_length_mm": 2.05,
+  "bottom_fan_head_gauge_diameter_mm": 8.0,
+  "bottom_fan_head_nominal_setback_mm": 0.2,
+  "bottom_fan_socket_gauge_diameter_mm": 10.0,
+  "oled_nominal_clearances_mm": {
+    "cage": 3.075,
+    "bottom_fan": 11.0,
+    "closed_trays": 7.475
+  },
+  "mesh": {
+    "bounds_mm": [
+      [
+        -76.0,
+        -76.0,
+        0.0
+      ],
+      [
+        76.0,
+        76.0,
+        174.89999
+      ]
+    ],
+    "triangles": 63708
+  }
+}

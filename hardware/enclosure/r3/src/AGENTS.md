@@ -15,7 +15,7 @@ check_vents.py：独立读取STEP，测通风面积、贯通与水平6mm横带�
 check_service.py：测主板/后扇/四盖锁盲孔与36项工具空间；比较主架和后框材料。
 check_frame.py：核对7mm盘、尖拱、键槽、改位底梁/前脚角板及显式基线材料加减。
 check_dfm.py：执行五种实际打印朝向的PETG FDM规则，记录警告及设计、I/O和STEP哈希。
-slice_candidates.py：执行P1S/PETG五盘切片，保存对象支撑覆盖，绑定输入哈希和指标。
+slice_candidates.py：执行 P1S/PETG 五盘切片。向 R7 提供可指定材料的预设解析与刀路统计。
 check_print.py：核对预设哈希、对象支撑持久化、内外G-code、床面禁区和路径间距。
 README.md：模型坐标、依赖、候选输出与验证边界。
 
